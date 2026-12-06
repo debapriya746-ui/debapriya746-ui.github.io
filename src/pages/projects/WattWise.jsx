@@ -196,6 +196,16 @@ export default function WattWise() {
         />
       </div>
 
+      <div className="in-short">
+        <p>Why build it this way</p>
+        <BulletList
+          items={[
+            "The problem is simple on purpose. Estimating a bill doesn't need an LLM, and the no-LLM wizard proves it.",
+            "WattWise is a testbed for the hard part of agent engineering: an agent that is safe, evaluated, and observable, with guardrails enforced in code rather than in prompts.",
+          ]}
+        />
+      </div>
+
       <Section id="architecture" title="1. Architecture">
         <p className="lede">One LLM agent picks from 7 tools; a wizard runs the same tools with no LLM.</p>
         <ArchitectureDiagram />
