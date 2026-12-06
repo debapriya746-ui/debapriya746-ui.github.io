@@ -1,0 +1,305 @@
+{
+ "price": [
+  {
+   "x": "Cheapest 20%",
+   "pre": 16.0,
+   "preLo": 14.9,
+   "preHi": 17.2,
+   "preMedian": 1393.0,
+   "post": 11.9,
+   "postLo": 10.7,
+   "postHi": 13.4,
+   "postMedian": 1354.0
+  },
+  {
+   "x": "Q2",
+   "pre": 13.0,
+   "preLo": 11.9,
+   "preHi": 14.1,
+   "preMedian": 2545.0,
+   "post": 11.0,
+   "postLo": 9.8,
+   "postHi": 12.4,
+   "postMedian": 2472.0
+  },
+  {
+   "x": "Q3",
+   "pre": 12.9,
+   "preLo": 11.9,
+   "preHi": 14.0,
+   "preMedian": 3816.0,
+   "post": 10.2,
+   "postLo": 9.0,
+   "postHi": 11.6,
+   "postMedian": 3659.0
+  },
+  {
+   "x": "Q4",
+   "pre": 10.6,
+   "preLo": 9.6,
+   "preHi": 11.6,
+   "preMedian": 5853.0,
+   "post": 10.7,
+   "postLo": 9.5,
+   "postHi": 12.0,
+   "postMedian": 5595.0
+  },
+  {
+   "x": "Dearest 20%",
+   "pre": 5.4,
+   "preLo": 4.7,
+   "preHi": 6.2,
+   "preMedian": 12481.0,
+   "post": 8.9,
+   "postLo": 7.7,
+   "postHi": 10.1,
+   "postMedian": 11712.0
+  }
+ ],
+ "education": [
+  {
+   "x": "None",
+   "pre": 11.5,
+   "preLo": 10.7,
+   "preHi": 12.4,
+   "post": 6.9,
+   "postLo": 6.1,
+   "postHi": 7.7
+  },
+  {
+   "x": "Under half",
+   "pre": 7.5,
+   "preLo": 6.6,
+   "preHi": 8.4,
+   "post": 7.9,
+   "postLo": 6.9,
+   "postHi": 9.1
+  },
+  {
+   "x": "Half",
+   "pre": 13.3,
+   "preLo": 12.1,
+   "preHi": 14.5,
+   "post": 7.8,
+   "postLo": 6.7,
+   "postHi": 9.1
+  },
+  {
+   "x": "Over half",
+   "pre": 12.3,
+   "preLo": 10.5,
+   "preHi": 14.5,
+   "post": 26.0,
+   "postLo": 21.9,
+   "postHi": 30.6
+  },
+  {
+   "x": "All",
+   "pre": 12.9,
+   "preLo": 12.1,
+   "preHi": 13.8,
+   "post": 18.2,
+   "postLo": 16.7,
+   "postHi": 19.7
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2015-01",
+   "quotes": 700
+  },
+  {
+   "month": "2015-02",
+   "quotes": 659
+  },
+  {
+   "month": "2015-03",
+   "quotes": 731
+  },
+  {
+   "month": "2015-04",
+   "quotes": 670
+  },
+  {
+   "month": "2015-05",
+   "quotes": 761
+  },
+  {
+   "month": "2015-06",
+   "quotes": 677
+  },
+  {
+   "month": "2015-07",
+   "quotes": 760
+  },
+  {
+   "month": "2015-08",
+   "quotes": 739
+  },
+  {
+   "month": "2015-09",
+   "quotes": 700
+  },
+  {
+   "month": "2015-10",
+   "quotes": 798
+  },
+  {
+   "month": "2015-11",
+   "quotes": 753
+  },
+  {
+   "month": "2015-12",
+   "quotes": 748
+  },
+  {
+   "month": "2016-01",
+   "quotes": 836
+  },
+  {
+   "month": "2016-02",
+   "quotes": 750
+  },
+  {
+   "month": "2016-03",
+   "quotes": 819
+  },
+  {
+   "month": "2016-04",
+   "quotes": 770
+  },
+  {
+   "month": "2016-05",
+   "quotes": 902
+  },
+  {
+   "month": "2016-06",
+   "quotes": 789
+  },
+  {
+   "month": "2016-07",
+   "quotes": 849
+  },
+  {
+   "month": "2016-08",
+   "quotes": 796
+  },
+  {
+   "month": "2016-09",
+   "quotes": 767
+  },
+  {
+   "month": "2016-10",
+   "quotes": 873
+  },
+  {
+   "month": "2016-11",
+   "quotes": 813
+  },
+  {
+   "month": "2016-12",
+   "quotes": 811
+  },
+  {
+   "month": "2017-01",
+   "quotes": 347
+  },
+  {
+   "month": "2017-02",
+   "quotes": 306
+  },
+  {
+   "month": "2017-03",
+   "quotes": 350
+  },
+  {
+   "month": "2017-04",
+   "quotes": 355
+  },
+  {
+   "month": "2017-05",
+   "quotes": 346
+  },
+  {
+   "month": "2017-06",
+   "quotes": 333
+  },
+  {
+   "month": "2017-07",
+   "quotes": 344
+  },
+  {
+   "month": "2017-08",
+   "quotes": 360
+  },
+  {
+   "month": "2017-09",
+   "quotes": 381
+  },
+  {
+   "month": "2017-10",
+   "quotes": 351
+  },
+  {
+   "month": "2017-11",
+   "quotes": 361
+  },
+  {
+   "month": "2017-12",
+   "quotes": 344
+  },
+  {
+   "month": "2018-01",
+   "quotes": 574
+  },
+  {
+   "month": "2018-02",
+   "quotes": 584
+  },
+  {
+   "month": "2018-03",
+   "quotes": 561
+  },
+  {
+   "month": "2018-04",
+   "quotes": 552
+  },
+  {
+   "month": "2018-05",
+   "quotes": 547
+  },
+  {
+   "month": "2018-06",
+   "quotes": 569
+  },
+  {
+   "month": "2018-07",
+   "quotes": 585
+  },
+  {
+   "month": "2018-08",
+   "quotes": 552
+  },
+  {
+   "month": "2018-09",
+   "quotes": 544
+  },
+  {
+   "month": "2018-10",
+   "quotes": 611
+  },
+  {
+   "month": "2018-11",
+   "quotes": 609
+  },
+  {
+   "month": "2018-12",
+   "quotes": 559
+  }
+ ],
+ "volumeDropPct": -57.0,
+ "eraCounts": {
+  "2015-16": 18471,
+  "2017-18": 11025
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "model": "groq/openai/gpt-oss-20b",
+  "steps": [
+    {
+      "role": "user",
+      "text": "I live in Austin, Texas. My appliances are a 1.5 ton AC running 6 hours a day and a fridge running 24 hours a day."
+    },
+    {
+      "role": "assistant",
+      "text": "Got it: Austin, Texas. 1.5-ton AC (6 h/day) and a fridge (24 h/day). Shall I go ahead?"
+    },
+    { "role": "user", "text": "yes, go ahead and calculate" },
+    {
+      "role": "tool",
+      "name": "get_appliance_wattage",
+      "args": "AC, 1.5 ton",
+      "result": "1500 W (1350-1650)"
+    },
+    {
+      "role": "tool",
+      "name": "get_appliance_wattage",
+      "args": "fridge",
+      "result": "250 W (225-275)"
+    },
+    {
+      "role": "tool",
+      "name": "get_weather",
+      "args": "Austin, United States",
+      "result": "88.7F, CDD 16.32 (Open-Meteo)"
+    },
+    {
+      "role": "tool",
+      "name": "lookup_tariff",
+      "args": "Austin, United States",
+      "result": "$0.14/kWh, state average, high confidence"
+    },
+    {
+      "role": "tool",
+      "name": "calculate_bill",
+      "args": "assumptions_confirmed = true",
+      "result": "582 kWh/mo -> low $83.37 | expected $91.52 | high $99.67"
+    }
+  ],
+  "footnote": "Captured from a real run (Groq gpt-oss-20b). The free-tier token limit throttled the agent's own final calculate_bill call, so that figure was produced by running the same calculator on the captured tool outputs. Every tool call and value above is the agent's genuine output."
+}

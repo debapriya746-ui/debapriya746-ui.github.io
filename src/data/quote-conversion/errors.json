@@ -1,0 +1,111 @@
+{
+ "topDecileFalsePositiveShare": 71.0,
+ "profiles": [
+  {
+   "who": "top-decile buyers",
+   "n": 857,
+   "premium": 2596,
+   "eduShare": 0.7,
+   "age": 44.1,
+   "credit": 678.0
+  },
+  {
+   "who": "top-decile false positives",
+   "n": 2093,
+   "premium": 2588,
+   "eduShare": 0.71,
+   "age": 44.0,
+   "credit": 677.0
+  },
+  {
+   "who": "missed buyers (dec 6-10)",
+   "n": 817,
+   "premium": 4319,
+   "eduShare": 0.36,
+   "age": 40.6,
+   "credit": 627.0
+  },
+  {
+   "who": "captured buyers (dec 1-5)",
+   "n": 2479,
+   "premium": 2955,
+   "eduShare": 0.6,
+   "age": 44.2,
+   "credit": 667.0
+  },
+  {
+   "who": "all quotes",
+   "n": 29496,
+   "premium": 3760,
+   "eduShare": 0.46,
+   "age": 42.1,
+   "credit": 641.0
+  }
+ ],
+ "eraAuc": {
+  "2015-16": 0.693,
+  "2017-18": 0.722
+ },
+ "calibration": [
+  {
+   "era": "2015-16",
+   "bin": 1,
+   "pred": 3.8,
+   "obs": 3.3
+  },
+  {
+   "era": "2015-16",
+   "bin": 2,
+   "pred": 7.0,
+   "obs": 6.8
+  },
+  {
+   "era": "2015-16",
+   "bin": 3,
+   "pred": 10.1,
+   "obs": 10.5
+  },
+  {
+   "era": "2015-16",
+   "bin": 4,
+   "pred": 14.0,
+   "obs": 14.3
+  },
+  {
+   "era": "2015-16",
+   "bin": 5,
+   "pred": 22.2,
+   "obs": 22.9
+  },
+  {
+   "era": "2017-18",
+   "bin": 1,
+   "pred": 3.6,
+   "obs": 3.4
+  },
+  {
+   "era": "2017-18",
+   "bin": 2,
+   "pred": 5.7,
+   "obs": 5.2
+  },
+  {
+   "era": "2017-18",
+   "bin": 3,
+   "pred": 8.1,
+   "obs": 8.6
+  },
+  {
+   "era": "2017-18",
+   "bin": 4,
+   "pred": 11.8,
+   "obs": 10.6
+  },
+  {
+   "era": "2017-18",
+   "bin": 5,
+   "pred": 23.3,
+   "obs": 25.0
+  }
+ ]
+}

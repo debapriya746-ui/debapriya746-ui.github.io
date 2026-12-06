@@ -1,0 +1,129 @@
+{
+ "models": [
+  {
+   "model": "CatBoost",
+   "why": "Reads ZIP, state and carrier as categories",
+   "auc": 0.7021,
+   "sd": 0.0114,
+   "top10": 28.7,
+   "foldMin": 0.683,
+   "foldMax": 0.722
+  },
+  {
+   "model": "CatBoost, one per era",
+   "why": "Lets the two markets split differently",
+   "auc": 0.7005,
+   "sd": 0.0101,
+   "top10": 28.2,
+   "foldMin": 0.682,
+   "foldMax": 0.715
+  },
+  {
+   "model": "XGBoost",
+   "why": "A second tree learner with different errors",
+   "auc": 0.7001,
+   "sd": 0.0118,
+   "top10": 28.3,
+   "foldMin": 0.68,
+   "foldMax": 0.722
+  },
+  {
+   "model": "Explainable boosting",
+   "why": "Every effect can be shown to a business partner",
+   "auc": 0.6952,
+   "sd": 0.0106,
+   "top10": 28.3,
+   "foldMin": 0.678,
+   "foldMax": 0.718
+  },
+  {
+   "model": "Average of the four (final)",
+   "why": "Errors cancel; nothing extra is fitted",
+   "auc": 0.705,
+   "sd": 0.011,
+   "top10": 29.1,
+   "foldMin": 0.688,
+   "foldMax": 0.726
+  }
+ ],
+ "screening": [
+  {
+   "model": "Logistic regression",
+   "auc": 0.6132,
+   "sd": 0.0142
+  },
+  {
+   "model": "LightGBM",
+   "auc": 0.6689,
+   "sd": 0.0126
+  },
+  {
+   "model": "XGBoost",
+   "auc": 0.6741,
+   "sd": 0.0102
+  }
+ ],
+ "blendWinsVsCatboost": 14,
+ "folds": [
+  {
+   "fold": 1,
+   "auc": 0.7163
+  },
+  {
+   "fold": 2,
+   "auc": 0.6999
+  },
+  {
+   "fold": 3,
+   "auc": 0.7143
+  },
+  {
+   "fold": 4,
+   "auc": 0.6961
+  },
+  {
+   "fold": 5,
+   "auc": 0.7005
+  },
+  {
+   "fold": 6,
+   "auc": 0.6883
+  },
+  {
+   "fold": 7,
+   "auc": 0.6881
+  },
+  {
+   "fold": 8,
+   "auc": 0.7061
+  },
+  {
+   "fold": 9,
+   "auc": 0.7087
+  },
+  {
+   "fold": 10,
+   "auc": 0.7264
+  },
+  {
+   "fold": 11,
+   "auc": 0.6967
+  },
+  {
+   "fold": 12,
+   "auc": 0.6997
+  },
+  {
+   "fold": 13,
+   "auc": 0.7185
+  },
+  {
+   "fold": 14,
+   "auc": 0.705
+  },
+  {
+   "fold": 15,
+   "auc": 0.7101
+  }
+ ]
+}

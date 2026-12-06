@@ -1,0 +1,15 @@
+{
+ "nLabeled": 29496,
+ "buyers": 3296,
+ "baseRate": 11.17,
+ "auc": 0.705,
+ "aucSd": 0.011,
+ "foldAucMin": 0.688,
+ "foldAucMax": 0.726,
+ "nFolds": 15,
+ "top10Conversion": 29.1,
+ "lift": 2.6,
+ "brier": 0.093,
+ "nHoldout": 7375,
+ "rawColumns": 52
+}

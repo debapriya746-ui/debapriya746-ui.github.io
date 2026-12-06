@@ -1,0 +1,67 @@
+{
+ "audit": {
+  "premiumEchoed": 7889,
+  "premiumMentions": 7889,
+  "ruleViolations": 0,
+  "inHoldout": false,
+  "flagsGain": -0.00045,
+  "flagsGainSd": 0.0035,
+  "flagsWins": 9,
+  "flagsFolds": 15
+ },
+ "nTrain": 22122,
+ "nNotes": 15184,
+ "split": [
+  {
+   "group": "Has a note",
+   "by": "note",
+   "rate": 12.4,
+   "n": 15184
+  },
+  {
+   "group": "No note",
+   "by": "note",
+   "rate": 8.4,
+   "n": 6938
+  },
+  {
+   "group": "Credit 600+",
+   "by": "credit",
+   "rate": 12.4,
+   "n": 15184
+  },
+  {
+   "group": "Credit < 600",
+   "by": "credit",
+   "rate": 8.4,
+   "n": 6938
+  }
+ ],
+ "exceptions": 0,
+ "objections": [
+  {
+   "reason": "Too expensive",
+   "quotes": 7905
+  },
+  {
+   "reason": "Lienholder or lease",
+   "quotes": 3618
+  },
+  {
+   "reason": "Wants to bundle home",
+   "quotes": 3499
+  },
+  {
+   "reason": "Coverage package",
+   "quotes": 1635
+  },
+  {
+   "reason": "Extra drivers",
+   "quotes": 915
+  },
+  {
+   "reason": "Catastrophe zone",
+   "quotes": 770
+  }
+ ]
+}

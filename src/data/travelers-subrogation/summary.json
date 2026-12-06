@@ -1,0 +1,15 @@
+{
+ "nClaims": 17999,
+ "nColumns": 27,
+ "baseRate": 22.9,
+ "testF1": 0.59,
+ "flagAllF1": 0.372,
+ "pick": {
+  "t": 0.3,
+  "precision": 0.512,
+  "recall": 0.668,
+  "flaggedShare": 0.299
+ },
+ "lift": 2.24,
+ "submittedThreshold": 0.315
+}

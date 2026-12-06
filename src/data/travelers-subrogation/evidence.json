@@ -1,0 +1,300 @@
+{
+ "settings": {
+  "trials": 100,
+  "cv_folds": 10,
+  "calibration": "isotonic",
+  "threshold_cv": "5x5 repeated stratified",
+  "threshold_option": "A"
+ },
+ "data": {
+  "n_claims": 17999,
+  "base_rate": 22.86
+ },
+ "data_quality": {
+  "vehicle_year": {
+   "n_future": 16603,
+   "pct_future": 92.24
+  },
+  "license_age": {
+   "total_claims": 17999,
+   "valid_pct": 85.05,
+   "invalid_pct": 14.95,
+   "worst_case_years": 20.0
+  },
+  "driver_age": {
+   "n_implausible": 444,
+   "pct_implausible": 2.47,
+   "min_age": 8.0,
+   "max_age": 241.0
+  },
+  "day_of_week": {
+   "total": 17999,
+   "matches": 2528,
+   "match_rate_pct": 14.05
+  },
+  "claim_years": [
+   2015,
+   2016
+  ]
+ },
+ "liability": [
+  {
+   "band": "0-25%",
+   "rate": 36.2,
+   "n": 1634
+  },
+  {
+   "band": "26-50%",
+   "rate": 24.3,
+   "n": 14393
+  },
+  {
+   "band": "51-75%",
+   "rate": 1.1,
+   "n": 1967
+  },
+  {
+   "band": "76-100%",
+   "rate": 0.0,
+   "n": 5
+  }
+ ],
+ "optuna": {
+  "best_cv_f1": 0.585,
+  "best_params": {
+   "n_estimators": 691,
+   "learning_rate": 0.02393571382119863,
+   "num_leaves": 27,
+   "max_depth": 10,
+   "min_child_weight": 0.0025339329857455885,
+   "min_data_in_leaf": 121,
+   "feature_fraction": 0.5621538762265947,
+   "bagging_fraction": 0.8468522677348768,
+   "bagging_freq": 7,
+   "reg_lambda": 0.00032985523501896,
+   "reg_alpha": 29.28234809075899,
+   "min_split_gain": 0.8800448762999544,
+   "scale_pos_weight": 1.59438114256675,
+   "threshold": 0.37081981826010446
+  },
+  "n_complete": 93
+ },
+ "importance_top20": [
+  {
+   "feature": "zip_code",
+   "importance": 3056
+  },
+  {
+   "feature": "liab_prct",
+   "importance": 738
+  },
+  {
+   "feature": "accident_type",
+   "importance": 319
+  },
+  {
+   "feature": "accident_site",
+   "importance": 264
+  },
+  {
+   "feature": "witness_present_ind",
+   "importance": 219
+  },
+  {
+   "feature": "in_network_bodyshop",
+   "importance": 193
+  },
+  {
+   "feature": "high_education_ind",
+   "importance": 188
+  },
+  {
+   "feature": "address_change_ind",
+   "importance": 158
+  },
+  {
+   "feature": "email_or_tel_available",
+   "importance": 128
+  },
+  {
+   "feature": "vehicle_price",
+   "importance": 126
+  },
+  {
+   "feature": "past_num_of_claims",
+   "importance": 120
+  },
+  {
+   "feature": "safety_rating",
+   "importance": 119
+  },
+  {
+   "feature": "vehicle_weight",
+   "importance": 110
+  },
+  {
+   "feature": "gender",
+   "importance": 85
+  },
+  {
+   "feature": "vehicle_color",
+   "importance": 77
+  },
+  {
+   "feature": "liab_prct_bin",
+   "importance": 73
+  },
+  {
+   "feature": "claim_to_vehicle_ratio",
+   "importance": 68
+  },
+  {
+   "feature": "living_status",
+   "importance": 60
+  },
+  {
+   "feature": "vehicle_category",
+   "importance": 50
+  },
+  {
+   "feature": "claim_est_payout",
+   "importance": 47
+  }
+ ],
+ "evaluation": {
+  "threshold": 0.29,
+  "best_raw_threshold": 0.29,
+  "f1_at_threshold": 0.5914,
+  "f1_se_at_threshold": 0.0021,
+  "precision_at_threshold": 0.5047,
+  "recall_at_threshold": 0.7147,
+  "brier_base": 0.1329,
+  "brier_calibrated": 0.1281,
+  "calibration_curve": {
+   "mean_pred": [
+    0.0021,
+    0.0175,
+    0.0415,
+    0.0762,
+    0.1263,
+    0.1828,
+    0.2675,
+    0.3681,
+    0.5034,
+    0.7049
+   ],
+   "observed": [
+    0.0039,
+    0.02,
+    0.0385,
+    0.0781,
+    0.1333,
+    0.185,
+    0.2681,
+    0.3657,
+    0.507,
+    0.6893
+   ]
+  },
+  "baselines": {
+   "flag_all_f1": 0.3722,
+   "liability_rule_f1": 0.4721,
+   "liability_rule_f1_sd": 0.0047,
+   "liability_rule_cutoffs": [
+    35,
+    40
+   ]
+  },
+  "per_1000_claims": {
+   "recoverable": 229,
+   "flagged": 324,
+   "flagged_recoverable": 164,
+   "flagged_not_recoverable": 161,
+   "missed": 65,
+   "random_review_same_count_recoverable": 74
+  }
+ },
+ "runtime_min": 40.6,
+ "importance_gain_top20": [
+  {
+   "feature": "liab_prct",
+   "share_pct": 30.5
+  },
+  {
+   "feature": "zip_code",
+   "share_pct": 25.0
+  },
+  {
+   "feature": "accident_type",
+   "share_pct": 22.1
+  },
+  {
+   "feature": "accident_site",
+   "share_pct": 7.8
+  },
+  {
+   "feature": "witness_present_ind",
+   "share_pct": 5.8
+  },
+  {
+   "feature": "liab_prct_bin",
+   "share_pct": 1.8
+  },
+  {
+   "feature": "high_education_ind",
+   "share_pct": 1.7
+  },
+  {
+   "feature": "in_network_bodyshop",
+   "share_pct": 1.2
+  },
+  {
+   "feature": "address_change_ind",
+   "share_pct": 1.0
+  },
+  {
+   "feature": "email_or_tel_available",
+   "share_pct": 0.8
+  },
+  {
+   "feature": "safety_rating",
+   "share_pct": 0.3
+  },
+  {
+   "feature": "vehicle_weight",
+   "share_pct": 0.3
+  },
+  {
+   "feature": "vehicle_price",
+   "share_pct": 0.2
+  },
+  {
+   "feature": "past_num_of_claims",
+   "share_pct": 0.2
+  },
+  {
+   "feature": "gender",
+   "share_pct": 0.2
+  },
+  {
+   "feature": "claim_to_vehicle_ratio",
+   "share_pct": 0.2
+  },
+  {
+   "feature": "vehicle_color",
+   "share_pct": 0.1
+  },
+  {
+   "feature": "living_status",
+   "share_pct": 0.1
+  },
+  {
+   "feature": "days_since_first_claim",
+   "share_pct": 0.1
+  },
+  {
+   "feature": "claim_est_payout",
+   "share_pct": 0.1
+  }
+ ]
+}

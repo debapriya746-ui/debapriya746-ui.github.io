@@ -1,0 +1,117 @@
+{
+ "flags": [
+  {
+   "flag": "Weekday doesn't match the claim date",
+   "share": 86.0,
+   "n": 15471,
+   "rateFlagged": 22.9,
+   "ciFlagged": [
+    22.2,
+    23.5
+   ],
+   "rateOther": 22.9,
+   "ciOther": [
+    21.3,
+    24.6
+   ]
+  },
+  {
+   "flag": "Vehicle built after the claim year",
+   "share": 92.2,
+   "n": 16603,
+   "rateFlagged": 22.7,
+   "ciFlagged": [
+    22.1,
+    23.3
+   ],
+   "rateOther": 25.0,
+   "ciOther": [
+    22.8,
+    27.3
+   ]
+  },
+  {
+   "flag": "License age above age at the claim",
+   "share": 15.0,
+   "n": 2691,
+   "rateFlagged": 23.4,
+   "ciFlagged": [
+    21.9,
+    25.0
+   ],
+   "rateOther": 22.8,
+   "ciOther": [
+    22.1,
+    23.4
+   ]
+  },
+  {
+   "flag": "Driver age outside 16-100",
+   "share": 3.6,
+   "n": 650,
+   "rateFlagged": 22.5,
+   "ciFlagged": [
+    19.4,
+    25.8
+   ],
+   "rateOther": 22.9,
+   "ciOther": [
+    22.3,
+    23.5
+   ]
+  }
+ ],
+ "weekdayMatchByOffset": [
+  {
+   "years": 0,
+   "match": 14.0
+  },
+  {
+   "years": 1,
+   "match": 13.7
+  },
+  {
+   "years": 2,
+   "match": 14.2
+  },
+  {
+   "years": 3,
+   "match": 14.9
+  },
+  {
+   "years": 4,
+   "match": 14.0
+  },
+  {
+   "years": 5,
+   "match": 14.1
+  },
+  {
+   "years": 6,
+   "match": 14.0
+  },
+  {
+   "years": 7,
+   "match": 13.9
+  },
+  {
+   "years": 8,
+   "match": 14.2
+  },
+  {
+   "years": 9,
+   "match": 14.4
+  },
+  {
+   "years": 10,
+   "match": 14.3
+  }
+ ],
+ "chanceMatch": 14.3,
+ "corrClaimYearVehicleYear": -0.002,
+ "corrBirthYearLicenseAge": 0.004,
+ "driverAgeRange": [
+  8,
+  241
+ ]
+}

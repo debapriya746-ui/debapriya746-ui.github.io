@@ -1,0 +1,61 @@
+{
+ "policyId": "policy_10011",
+ "drivers": [
+  {
+   "age": 40,
+   "education": "degree",
+   "lives": "own"
+  },
+  {
+   "age": 17,
+   "education": "none",
+   "lives": "dependent"
+  },
+  {
+   "age": 18,
+   "education": "none",
+   "lives": "dependent"
+  }
+ ],
+ "vehicles": [
+  {
+   "car": 1,
+   "make": "CHRYSLER",
+   "age": 9.0,
+   "milesPerYear": 15800
+  },
+  {
+   "car": 2,
+   "make": "HONDA",
+   "age": 9.0,
+   "milesPerYear": 20300
+  },
+  {
+   "car": 3,
+   "make": "SUBARU",
+   "age": 7.0,
+   "milesPerYear": 18100
+  },
+  {
+   "car": 4,
+   "make": "HONDA",
+   "age": 8.0,
+   "milesPerYear": 13900
+  }
+ ],
+ "claimedCars": 3,
+ "row": {
+  "AGE_MEAN": 25.0,
+  "AGE_MIN": 17,
+  "AGE_MAX": 40,
+  "EDU_SHARE": 0.33,
+  "VEH_ROWS": 4,
+  "VEH_AGE_MEAN": 8.25,
+  "MILEAGE_MEAN": 17025
+ },
+ "crossJoinRows": 12,
+ "ageSpanOver20Share": 41.4,
+ "midAgeYoungRate": 10.6,
+ "midAgeNoYoungRate": 15.4,
+ "vehCountDisagreeShare": 79.6
+}

@@ -1,0 +1,94 @@
+{
+ "rows": [
+  {
+   "decile": 1,
+   "quotes": 2950,
+   "buyers": 857,
+   "observed": 29.1,
+   "predicted": 27.1,
+   "cumCapture": 26.0,
+   "cumQuotes": 10.0
+  },
+  {
+   "decile": 2,
+   "quotes": 2949,
+   "buyers": 537,
+   "observed": 18.2,
+   "predicted": 18.2,
+   "cumCapture": 42.3,
+   "cumQuotes": 20.0
+  },
+  {
+   "decile": 3,
+   "quotes": 2950,
+   "buyers": 427,
+   "observed": 14.5,
+   "predicted": 14.5,
+   "cumCapture": 55.2,
+   "cumQuotes": 30.0
+  },
+  {
+   "decile": 4,
+   "quotes": 2949,
+   "buyers": 360,
+   "observed": 12.2,
+   "predicted": 12.1,
+   "cumCapture": 66.2,
+   "cumQuotes": 40.0
+  },
+  {
+   "decile": 5,
+   "quotes": 2950,
+   "buyers": 298,
+   "observed": 10.1,
+   "predicted": 10.1,
+   "cumCapture": 75.2,
+   "cumQuotes": 50.0
+  },
+  {
+   "decile": 6,
+   "quotes": 2949,
+   "buyers": 261,
+   "observed": 8.9,
+   "predicted": 8.5,
+   "cumCapture": 83.1,
+   "cumQuotes": 60.0
+  },
+  {
+   "decile": 7,
+   "quotes": 2950,
+   "buyers": 200,
+   "observed": 6.8,
+   "predicted": 7.0,
+   "cumCapture": 89.2,
+   "cumQuotes": 70.0
+  },
+  {
+   "decile": 8,
+   "quotes": 2949,
+   "buyers": 161,
+   "observed": 5.5,
+   "predicted": 5.8,
+   "cumCapture": 94.1,
+   "cumQuotes": 80.0
+  },
+  {
+   "decile": 9,
+   "quotes": 2950,
+   "buyers": 115,
+   "observed": 3.9,
+   "predicted": 4.5,
+   "cumCapture": 97.6,
+   "cumQuotes": 90.0
+  },
+  {
+   "decile": 10,
+   "quotes": 2950,
+   "buyers": 80,
+   "observed": 2.7,
+   "predicted": 2.9,
+   "cumCapture": 100.0,
+   "cumQuotes": 100.0
+  }
+ ]
+}

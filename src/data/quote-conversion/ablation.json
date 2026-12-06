@@ -1,0 +1,71 @@
+{
+ "folds": 15,
+ "steps": [
+  {
+   "step": "Policy table only",
+   "short": "Policy only",
+   "columns": 16,
+   "auc": 0.6403,
+   "sd": 0.0126,
+   "gain": null,
+   "gainSd": null,
+   "wins": null,
+   "passes": null
+  },
+  {
+   "step": "+ driver table summarised",
+   "short": "+ drivers",
+   "columns": 20,
+   "auc": 0.6826,
+   "sd": 0.0113,
+   "gain": 0.0423,
+   "gainSd": 0.0072,
+   "wins": 15,
+   "passes": true
+  },
+  {
+   "step": "+ vehicles listed, price per car",
+   "short": "+ vehicles",
+   "columns": 23,
+   "auc": 0.6927,
+   "sd": 0.011,
+   "gain": 0.0101,
+   "gainSd": 0.0032,
+   "wins": 15,
+   "passes": true
+  },
+  {
+   "step": "Trim to the chosen 16",
+   "short": "Trim to 16",
+   "columns": 16,
+   "auc": 0.701,
+   "sd": 0.0116,
+   "gain": 0.0083,
+   "gainSd": 0.0037,
+   "wins": 15,
+   "passes": true
+  },
+  {
+   "step": "+ price and education split by era",
+   "short": "+ era split",
+   "columns": 20,
+   "auc": 0.7021,
+   "sd": 0.0114,
+   "gain": 0.0011,
+   "gainSd": 0.0018,
+   "wins": 12,
+   "passes": false
+  },
+  {
+   "step": "+ average of 4 models",
+   "short": "Blend",
+   "columns": 20,
+   "auc": 0.705,
+   "sd": 0.011,
+   "gain": 0.0028,
+   "gainSd": 0.0018,
+   "wins": 14,
+   "passes": true
+  }
+ ]
+}

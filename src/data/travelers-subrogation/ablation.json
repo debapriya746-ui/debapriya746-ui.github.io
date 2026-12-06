@@ -1,0 +1,65 @@
+{
+ "folds": 15,
+ "steps": [
+  {
+   "step": "Flag every claim",
+   "short": "Flag all",
+   "columns": 0,
+   "f1": 0.3722,
+   "sd": 0.0,
+   "auc": 0.5,
+   "gain": null,
+   "foldsImproved": null
+  },
+  {
+   "step": "Liability % only",
+   "short": "Liability",
+   "columns": 2,
+   "f1": 0.4795,
+   "sd": 0.0039,
+   "auc": 0.722,
+   "gain": 0.1073,
+   "foldsImproved": null
+  },
+  {
+   "step": "+ accident type, site, witness, police report",
+   "short": "+ 4 claim facts",
+   "columns": 6,
+   "f1": 0.575,
+   "sd": 0.0081,
+   "auc": 0.825,
+   "gain": 0.0955,
+   "foldsImproved": 15
+  },
+  {
+   "step": "+ all other raw columns",
+   "short": "+ other raw",
+   "columns": 27,
+   "f1": 0.5822,
+   "sd": 0.0118,
+   "auc": 0.83,
+   "gain": 0.0072,
+   "foldsImproved": 11
+  },
+  {
+   "step": "+ engineered features (full pipeline)",
+   "short": "+ engineered",
+   "columns": 46,
+   "f1": 0.5808,
+   "sd": 0.0078,
+   "auc": 0.83,
+   "gain": -0.0014,
+   "foldsImproved": 7
+  },
+  {
+   "step": "Full pipeline without the 3 anomaly flags",
+   "short": "No flags",
+   "columns": 43,
+   "f1": 0.581,
+   "sd": 0.0096,
+   "auc": 0.83,
+   "gain": 0.0002,
+   "foldsImproved": 8
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "baseRate": 22.9,
+ "nClaims": 17999,
+ "factors": [
+  {
+   "factor": "Our driver's share of the fault",
+   "levels": [
+    {
+     "level": "0-25%",
+     "n": 1634,
+     "rate": 36.2,
+     "lo": 33.9,
+     "hi": 38.5
+    },
+    {
+     "level": "26-50%",
+     "n": 14393,
+     "rate": 24.3,
+     "lo": 23.6,
+     "hi": 25.0
+    },
+    {
+     "level": "51-75%",
+     "n": 1967,
+     "rate": 1.1,
+     "lo": 0.7,
+     "hi": 1.6
+    },
+    {
+     "level": "76-100%",
+     "n": 5,
+     "rate": 0.0,
+     "lo": -0.0,
+     "hi": 43.4
+    }
+   ]
+  },
+  {
+   "factor": "Accident type (multi-car unless single)",
+   "levels": [
+    {
+     "level": "Unclear fault",
+     "n": 6554,
+     "rate": 34.8,
+     "lo": 33.7,
+     "hi": 36.0
+    },
+    {
+     "level": "Clear fault",
+     "n": 6180,
+     "rate": 24.6,
+     "lo": 23.6,
+     "hi": 25.7
+    },
+    {
+     "level": "Single car",
+     "n": 5265,
+     "rate": 5.9,
+     "lo": 5.3,
+     "hi": 6.6
+    }
+   ]
+  },
+  {
+   "factor": "Accident site",
+   "levels": [
+    {
+     "level": "Highway",
+     "n": 4637,
+     "rate": 31.3,
+     "lo": 30.0,
+     "hi": 32.6
+    },
+    {
+     "level": "Local",
+     "n": 4745,
+     "rate": 30.2,
+     "lo": 28.9,
+     "hi": 31.5
+    },
+    {
+     "level": "Parking",
+     "n": 4308,
+     "rate": 14.5,
+     "lo": 13.4,
+     "hi": 15.5
+    },
+    {
+     "level": "Unknown",
+     "n": 4309,
+     "rate": 14.1,
+     "lo": 13.1,
+     "hi": 15.2
+    }
+   ]
+  },
+  {
+   "factor": "Witness present",
+   "levels": [
+    {
+     "level": "Yes",
+     "n": 7378,
+     "rate": 32.0,
+     "lo": 30.9,
+     "hi": 33.1
+    },
+    {
+     "level": "No",
+     "n": 10621,
+     "rate": 16.5,
+     "lo": 15.8,
+     "hi": 17.2
+    }
+   ]
+  },
+  {
+   "factor": "Police report filed",
+   "levels": [
+    {
+     "level": "Yes",
+     "n": 10880,
+     "rate": 23.6,
+     "lo": 22.8,
+     "hi": 24.4
+    },
+    {
+     "level": "No",
+     "n": 7119,
+     "rate": 21.8,
+     "lo": 20.9,
+     "hi": 22.8
+    }
+   ]
+  }
+ ]
+}

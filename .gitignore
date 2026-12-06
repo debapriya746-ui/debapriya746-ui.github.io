@@ -1,0 +1,8 @@
+node_modules
+out
+dist
+.DS_Store
+*.local
+
+# Not used by the site
+public/profile/OPT_Photo.jpeg
