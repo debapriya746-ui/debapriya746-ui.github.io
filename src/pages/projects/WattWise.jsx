@@ -183,7 +183,7 @@ export default function WattWise() {
           { value: "2", label: "modes" },
           { value: "7", label: "tools" },
           { value: "1", label: "MCP server" },
-          { value: "8", label: "eval cases" },
+          { value: "8 + 10", label: "agent evals + fixed tests" },
         ]}
       />
 
@@ -214,7 +214,7 @@ export default function WattWise() {
       <Section id="evaluation" title="3. Evaluation & observability">
         <BulletList
           items={[
-            "8 cases score tool-selection, guardrails, and injection resistance.",
+            "8 agent eval cases score tool selection, guardrails, and prompt-injection resistance.",
             "Latency, tokens, and tool calls tracked at /metrics.",
           ]}
         />
@@ -265,7 +265,7 @@ export default function WattWise() {
       <Section id="testing" title="7. Testing & deployment">
         <BulletList
           items={[
-            "10 deterministic eval cases + agent eval harness run in CI.",
+            "10 fixed (deterministic) test cases plus the 8 agent eval cases run in CI.",
             "Deployed live on Streamlit Cloud; wizard is the no-limit fallback.",
           ]}
         />

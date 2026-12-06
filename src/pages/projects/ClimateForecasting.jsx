@@ -25,7 +25,7 @@ export default function ClimateForecasting() {
         metrics={[
           { value: "25 yrs", label: "of daily weather data" },
           { value: "10", label: "Indian cities modeled" },
-          { value: "9,132", label: "daily observations" },
+          { value: "91,320", label: "daily observations" },
           { value: "2", label: "purpose-built models" },
         ]}
       />
@@ -120,7 +120,7 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
               highlight: true,
               points: [
                 "Per-city order selected via AIC, guided by ACF/PACF diagnostics",
-                "Beat persistence/seasonal-mean baseline in all 10 cities",
+                "Beat the best simple baseline in only 2 of 10 cities on the 2024 holdout (see below)",
                 "7 of 10 cities passed residual white-noise checks",
               ],
             },
@@ -131,7 +131,7 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
               points: [
                 "Poisson-family loss, justified by a derived Tweedie power of 1.93",
                 "Lag features (1/2/3/12/24-month), rolling stats, and cyclical month encodings as inputs",
-                "Benchmarked against the same baselines as SARIMA",
+                "Beat the best simple baseline in 2 of 10 cities (Ahmedabad, Chennai)",
               ],
             },
           ]}
@@ -141,7 +141,7 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
       <Section id="results" title="Key Results">
         <ResultGrid
           results={[
-            { value: "0.83°C", label: "Best temperature RMSE", note: "Chennai" },
+            { value: "2 / 10", label: "Cities where SARIMA beat a monthly average", note: "2024 holdout" },
             { value: "1.93", label: "Derived Tweedie power", note: "confirms Poisson-Gamma fit" },
             { value: "7 / 10", label: "Cities passed residual checks" },
             { value: "+0.7° / −0.8°", label: "Divergent 25-yr trend", note: "Bangalore vs. Jaipur" },
@@ -149,7 +149,8 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
         />
         <BulletList
           items={[
-            "Every city's SARIMA model beat its own baseline on 2024 holdout data - the added complexity earned its keep everywhere, not just on average.",
+            "A simple baseline was hard to beat. Forecasting each month as its 24-year average beat SARIMA in 8 of 10 cities on the 2024 holdout, and beat the rainfall model in 8 of 10 too. The models still capture the seasonal shape well, but the extra complexity did not pay off over a plain monthly average.",
+            "The holdout is a single year (12 months per city), so one unusual year can swing these comparisons. A fairer test would compare models and baselines over several rolling years.",
             "Delhi, Hyderabad, and Mumbai showed residual autocorrelation, flagged as a sign local effects (e.g. urban heat islands) aren't fully captured yet.",
             "Mumbai's forecast correctly identifies its July monsoon peak (~817mm) as the year's dominant event, consistent with 25 years of history.",
           ]}
@@ -199,22 +200,23 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
       <Section id="technical-details" title="Technical Details">
         <Collapsible title="Temperature model results by city">
           <DataTable
-            columns={["City", "Order", "Seasonal", "AIC", "Ljung-Box p", "White noise?"]}
+            columns={["City", "Order", "Seasonal", "AIC", "Ljung-Box p", "White noise?", "Holdout RMSE (°C)", "Best baseline (°C)", "Beats baseline?"]}
             rows={[
-              ["Ahmedabad", "(2,0,1)", "(1,0,0,12)", "1096.8", "0.564", "Yes"],
-              ["Bangalore", "(1,0,0)", "(1,0,2,12)", "799.8", "0.522", "Yes"],
-              ["Chennai", "(1,0,3)", "(1,0,1,12)", "814.8", "0.209", "Yes"],
-              ["Delhi", "(1,0,0)", "(1,0,1,12)", "1116.7", "0.019", "No"],
-              ["Hyderabad", "(0,0,2)", "(0,0,2,12)", "1143.3", "0.001", "No"],
-              ["Jaipur", "(1,0,0)", "(1,0,2,12)", "1094.4", "0.328", "Yes"],
-              ["Kolkata", "(1,0,0)", "(1,0,1,12)", "909.4", "0.320", "Yes"],
-              ["Lucknow", "(1,0,0)", "(1,0,1,12)", "1072.9", "0.077", "Yes"],
-              ["Mumbai", "(1,0,0)", "(1,0,2,12)", "785.5", "0.035", "No"],
-              ["Pune", "(1,0,0)", "(1,0,2,12)", "878.6", "0.077", "Yes"],
+              ["Ahmedabad", "(2,0,1)", "(1,0,0,12)", "1096.8", "0.564", "Yes", "1.71", "1.12", "No"],
+              ["Bangalore", "(1,0,0)", "(1,0,2,12)", "799.8", "0.522", "Yes", "1.57", "1.62", "Yes"],
+              ["Chennai", "(1,0,3)", "(1,0,1,12)", "814.8", "0.209", "Yes", "0.83", "0.65", "No"],
+              ["Delhi", "(1,0,0)", "(1,0,1,12)", "1116.7", "0.019", "No", "1.66", "1.43", "No"],
+              ["Hyderabad", "(0,0,2)", "(0,0,2,12)", "1143.3", "0.001", "No", "2.34", "0.80", "No"],
+              ["Jaipur", "(1,0,0)", "(1,0,2,12)", "1094.4", "0.328", "Yes", "1.30", "1.24", "No"],
+              ["Kolkata", "(1,0,0)", "(1,0,1,12)", "909.4", "0.320", "Yes", "1.19", "1.20", "Yes"],
+              ["Lucknow", "(1,0,0)", "(1,0,1,12)", "1072.9", "0.077", "Yes", "1.58", "1.56", "No"],
+              ["Mumbai", "(1,0,0)", "(1,0,2,12)", "785.5", "0.035", "No", "1.15", "1.13", "No"],
+              ["Pune", "(1,0,0)", "(1,0,2,12)", "878.6", "0.077", "Yes", "1.25", "1.21", "No"],
             ]}
           />
           <p className="lede" style={{ fontSize: "0.85rem", marginTop: "0.75rem", color: "var(--ink-soft)" }}>
-            Full per-city diagnostics (sarima_diagnostics_report.csv). 7 of 10 pass the Ljung-Box white-noise
+            Best baseline: the better of two simple forecasts, the same month last year or that month's
+            2000–2023 average. Full per-city diagnostics (sarima_diagnostics_report.csv). 7 of 10 pass the Ljung-Box white-noise
             check; Delhi, Hyderabad, and Mumbai are flagged, not hidden. The 4-panel residual diagnostics below
             confirm this visually for two representative cities.
           </p>
@@ -234,20 +236,24 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
 
         <Collapsible title="Precipitation model results by city">
           <DataTable
-            columns={["City", "Holdout RMSE (mm)", "Holdout MAE (mm)"]}
+            columns={["City", "Model RMSE (mm)", "Model MAE (mm)", "Best baseline RMSE (mm)", "Beats baseline?"]}
             rows={[
-              ["Chennai", "59.91", "40.36"],
-              ["Jaipur", "75.19", "42.85"],
-              ["Hyderabad", "91.10", "56.86"],
-              ["Delhi", "92.18", "51.85"],
-              ["Kolkata", "106.11", "75.44"],
-              ["Mumbai", "141.39", "72.04"],
+              ["Ahmedabad", "73.43", "37.75", "78.7", "Yes"],
+              ["Bangalore", "63.86", "49.40", "46.0", "No"],
+              ["Chennai", "59.91", "40.36", "70.3", "Yes"],
+              ["Delhi", "92.18", "51.85", "80.4", "No"],
+              ["Hyderabad", "91.10", "56.86", "71.7", "No"],
+              ["Jaipur", "75.19", "42.85", "56.3", "No"],
+              ["Kolkata", "106.11", "75.44", "93.5", "No"],
+              ["Lucknow", "51.96", "35.74", "43.2", "No"],
+              ["Mumbai", "141.39", "72.04", "93.1", "No"],
+              ["Pune", "85.88", "44.06", "40.8", "No"],
             ]}
           />
           <p className="lede" style={{ fontSize: "0.85rem", marginTop: "0.75rem", color: "var(--ink-soft)" }}>
             Rain RMSE scales with rainfall volume, so Mumbai's ~141mm (monsoon peaks above 800mm) is not a worse
-            fit than drier Chennai. The Poisson loss is conservative on extremes, trading peak magnitude for
-            lower average error.
+            fit than drier Chennai. The Poisson loss is conservative on extremes, so the model tends to
+            underpredict the biggest monsoon months.
           </p>
         </Collapsible>
       </Section>

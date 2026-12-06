@@ -2,11 +2,14 @@ export const profile = {
   name: "Debapriya Chatterjee",
   role: "Data Scientist",
   email: "debapriya746@gmail.com",
-  linkedin: "https://www.linkedin.com/in/debapriya-chatterjee-28318723a/",
+  linkedin: "https://www.linkedin.com/in/debapriya-chatterjee99/",
   github: "https://github.com/debapriya746-ui",
   resumeUrl: "/resume/Debapriya_Chatterjee_Resume.pdf",
   photo: "/profile/debapriya.jpg",
   tagline: "Turning messy data into decisions people can trust.",
+  availability: "Graduating December 2026 · open to full-time Data Scientist roles",
+  homeIntro:
+    "I'm a data scientist finishing my M.S. in Data Science at UConn, after three years of experimental physics research. I build end-to-end models, from insurance risk and quote conversion to climate forecasting and LLM systems, and I care as much about validating them honestly as about the score.",
   intro: [
     "I'm a Master's student in Data Science at the University of Connecticut with a background in experimental physics and over three years of research experience in condensed matter physics. My work combines statistical modeling, machine learning, and scientific reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
   ],
@@ -169,15 +172,15 @@ export const skills = [
   },
   {
     group: "Libraries",
-    items: ["NumPy", "Pandas", "SciPy", "Scikit-learn", "LightGBM", "XGBoost", "Matplotlib", "Seaborn"],
+    items: ["NumPy", "Pandas", "SciPy", "Scikit-learn", "statsmodels", "LightGBM", "XGBoost", "CatBoost", "Optuna", "SHAP", "Matplotlib", "Seaborn"],
   },
   {
     group: "Tools",
-    items: ["Tableau", "Excel", "VS Code", "GitHub", "Google Colab", "Claude Code"],
+    items: ["Tableau", "Excel", "Streamlit", "VS Code", "Git & GitHub Actions", "Google Colab", "Claude Code"],
   },
   {
     group: "Generative AI & LLMs",
-    items: ["Graph-RAG", "RAG", "Prompt Engineering", "LLM Evaluation"],
+    items: ["Graph-RAG", "RAG", "Prompt Engineering", "LLM Evaluation", "Google ADK", "Model Context Protocol (MCP)"],
   },
   {
     group: "Machine Learning & Statistics",

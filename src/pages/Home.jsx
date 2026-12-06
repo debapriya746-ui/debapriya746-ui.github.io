@@ -19,7 +19,26 @@ export default function Home() {
 
   return (
     <section className="page">
-      <h1 className="lede">Welcome to my Data Science Portfolio!</h1>
+      <div className="about-hero home-hero">
+        <div className="about-hero-copy">
+          <p className="section-label">Data Science Portfolio</p>
+          <h1 className="about-name">{profile.name}</h1>
+          <p className="about-tagline">{profile.tagline}</p>
+          <p className="lede">{profile.homeIntro}</p>
+          <div className="about-meta-row">
+            <span>{profile.availability}</span>
+          </div>
+          <a className="about-resume-btn" href={profile.resumeUrl} download>
+            Download Resume ↓
+          </a>
+        </div>
+        <img
+          className="profile-photo profile-photo--about"
+          src={profile.photo}
+          alt={profile.name}
+          onError={(e) => { e.currentTarget.style.display = "none"; }}
+        />
+      </div>
 
       <div className="home-contact">
         <p className="section-label">Get in Touch</p>
@@ -55,15 +74,6 @@ export default function Home() {
           </ul>
         </div>
       ))}
-
-      <div className="home-footer-photo">
-        <img
-          className="profile-photo profile-photo--home"
-          src={profile.photo}
-          alt={profile.name}
-          onError={(e) => { e.currentTarget.style.display = "none"; }}
-        />
-      </div>
     </section>
   );
 }

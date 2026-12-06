@@ -120,7 +120,8 @@ export default function DietaryRecommendation() {
         <Collapsible title="Robustness check">
           <BulletList
             items={[
-              "Held up across top-k RAG {3, 5, 10}, top-k safe-list {5, 10, 20}, and 3 embedding models (MiniLM, MPNet, PubMedBERT) - 10 reconfigured comparisons, all staying below d = 0.20.",
+              "Re-ran the comparison with 10 different settings: retrieval depth (top-k 3, 5, 10), safe-list size (5, 10, 20), and 3 embedding models (MiniLM, MPNet, PubMedBERT).",
+              "None of these changes moved the result by more than a small effect size (Cohen's d < 0.20), so the safety gain is not an artifact of one lucky configuration.",
             ]}
           />
         </Collapsible>
@@ -152,7 +153,7 @@ export default function DietaryRecommendation() {
             items={[
               {
                 title: "Limitation 1: substring matching",
-                text: "Matched whole words, never prefixes - read \"…an INappropriate choice…\" as \"appropriate,\" scoring a rejection as approval.",
+                text: "Matched keywords anywhere inside a word, so \"…an INappropriate choice…\" counted as \"appropriate\" and a rejection was scored as an approval.",
                 tags: ["Negation scan", "False positive"],
               },
               {
