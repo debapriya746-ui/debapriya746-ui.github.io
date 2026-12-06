@@ -21,7 +21,7 @@ export default function TravelersSubrogation() {
         title="Finding Recoverable Auto-Insurance Claims (Subrogation)"
         subtitle={`Trained on ${E.data.n_claims.toLocaleString()} auto claims to predict which ones can be recovered from the at-fault party, using LightGBM, isotonic calibration and a 1-SE threshold. Travelers University Modeling Competition 2025, team of three.`}
         stack={["Python", "LightGBM", "Optuna", "Isotonic Calibration", "Repeated CV"]}
-        repoUrl="https://github.com/debapriya746-ui/travelers-subrogation-model"
+        repoUrl="https://github.com/debapriya746-ui/finding-recoverable-auto-insurance-claims"
       />
 
       <div className="in-short">

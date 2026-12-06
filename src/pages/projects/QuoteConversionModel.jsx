@@ -37,6 +37,7 @@ export default function QuoteConversionModel() {
         title="Predicting Which Auto-Insurance Quotes Become Policies"
         subtitle={`Trained on ${n(summary.nLabeled)} auto-insurance quotes to rank how likely each customer is to buy, using CatBoost, XGBoost and explainable boosting. Travelers University Modeling Competition 2026, team of two.`}
         stack={["Python", "CatBoost", "XGBoost", "Explainable Boosting", "Nested CV"]}
+        repoUrl="https://github.com/debapriya746-ui/auto-insurance-quote-conversion"
       />
 
       <div className="in-short">
