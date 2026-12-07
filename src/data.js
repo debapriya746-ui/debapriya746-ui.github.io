@@ -29,11 +29,11 @@ export const experience = [
     title: "Graduate Researcher",
     org: "UConn MINDS Lab",
     date: "May 2026 – Present",
-    sub: "Multimodal LLM-Based Dietary Recommendation System",
+    sub: "Safer LLM Dietary Advice with Clinical Guardrails",
     bullets: [
-      "Built a pipeline combining structured health data, food-image inputs, and NHANES/FNDDS nutrition data.",
-      "Implemented GraphRAG retrieval to ground recommendations in real nutrition records.",
-      "Compared LLM-only, RAG, and rule-guided RAG pipelines on safety and personalization.",
+      "Built LLM pipelines that recommend foods for patients with chronic conditions, using NHANES health data and FNDDS nutrition records.",
+      "Added GraphRAG retrieval and a clinical rule engine; together they raised the share of risky foods correctly flagged from 53.7% to 77.9%.",
+      "Caught a broken evaluation metric through a manual audit and replaced it before trusting any result.",
     ],
   },
   {
@@ -112,12 +112,12 @@ export const projects = [
   },
   {
     slug: "dietary-recommendation",
-    title: "Multimodal Dietary Recommendation System",
+    title: "Safer LLM Dietary Advice with Clinical Guardrails",
     category: "LLM, Multimodal & Agentic AI",
     date: "UConn MINDS Lab",
     stack: ["Python", "Llama 3.3 70B", "GraphRAG", "Rule Engine"],
     summary:
-      "Built GraphRAG and a clinical rule engine to test whether hybrid retrieval and rules make LLM dietary recommendations safer than an LLM alone.",
+      "Added GraphRAG retrieval and a clinical rule engine to an LLM, raising the share of risky foods it correctly flags from 53.7% to 77.9%.",
     sections: [
       { id: "business-context", label: "Business Context" },
       { id: "approach", label: "Approach" },
@@ -125,7 +125,7 @@ export const projects = [
       { id: "ablation-study", label: "Ablation Study" },
       { id: "method-limitation", label: "Where a Method Broke Down" },
       { id: "contribution", label: "My Contribution" },
-      { id: "status", label: "Status & Next Steps" },
+      { id: "status", label: "Next Steps" },
     ],
   },
   {

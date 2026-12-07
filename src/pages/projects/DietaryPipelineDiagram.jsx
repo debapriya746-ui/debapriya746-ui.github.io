@@ -4,7 +4,7 @@ export default function DietaryPipelineDiagram() {
       viewBox="0 0 680 536"
       xmlns="http://www.w3.org/2000/svg"
       role="img"
-      aria-label="Pipeline: shared food identification forks into three independent pipelines, each producing its own recommendation, then compared"
+      aria-label="Pipeline: the same patient and verified food label feed three independent pipelines, each producing its own recommendation, then compared"
       style={{ width: "100%", maxWidth: "640px", display: "block", margin: "0 auto" }}
     >
       <defs>
@@ -16,13 +16,13 @@ export default function DietaryPipelineDiagram() {
       {/* Shared steps: input and food identification */}
       <rect x="220" y="20" width="240" height="56" rx="10" fill="var(--bg-panel)" stroke="var(--line)" />
       <text x="340" y="44" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="15" fontWeight="600" fill="var(--ink)">Input</text>
-      <text x="340" y="62" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="12" fill="var(--ink-soft)">Meal photo + patient clinical profile</text>
+      <text x="340" y="62" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="12" fill="var(--ink-soft)">Food + patient clinical profile (NHANES)</text>
 
       <line x1="340" y1="76" x2="340" y2="108" stroke="var(--ink-soft)" strokeWidth="1.2" markerEnd="url(#pdarrow)" />
 
       <rect x="170" y="108" width="340" height="60" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" />
-      <text x="340" y="133" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="15" fontWeight="600" fill="var(--ink)">Llama 3.2 90B Vision</text>
-      <text x="340" y="152" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="12" fill="var(--ink-soft)">Outputs structured JSON: food name + attributes</text>
+      <text x="340" y="133" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="15" fontWeight="600" fill="var(--ink)">Verified food label</text>
+      <text x="340" y="152" textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="12" fill="var(--ink-soft)">Fixed for all pipelines, so recognition errors can't skew results</text>
 
       {/* Fork: the same structured output feeds all three pipelines */}
       <line x1="340" y1="168" x2="340" y2="190" stroke="var(--ink-soft)" strokeWidth="1.2" />

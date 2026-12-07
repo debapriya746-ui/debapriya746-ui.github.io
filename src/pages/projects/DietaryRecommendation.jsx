@@ -13,9 +13,9 @@ export default function DietaryRecommendation() {
   return (
     <section className="page case-study dietary-page">
       <Hero
-        title="Multimodal Dietary Recommendation System"
-        subtitle="A UConn MINDS Lab research project testing whether hybrid retrieval and clinical rule constraints make LLM-based dietary recommendations safer than an LLM acting alone on a patient's meal photo."
-        status="Ongoing"
+        title="Safer LLM Dietary Advice with Clinical Guardrails"
+        subtitle="Can retrieval and hard clinical rules stop an LLM from approving foods that are risky for a patient's conditions? Built and evaluated three pipelines on real NHANES patients at UConn's MINDS Lab."
+        status="Phase 2 in progress"
         stack={["Python", "Llama 3.3 70B", "GraphRAG", "Rule Engine"]}
       />
 
@@ -45,8 +45,8 @@ export default function DietaryRecommendation() {
 
       <Section id="approach" title="2. Approach: three pipelines">
         <p className="lede" style={{ marginBottom: "1.25rem" }}>
-          A meal photo and clinical profile feed a vision LLM that extracts structured food data, then fork into three
-          pipelines evaluated independently so each added layer's effect can be isolated.
+          The same patient, the same food, and the same model go into three pipelines. Only the added layer changes,
+          so each layer's effect can be measured on its own.
         </p>
         <DietaryPipelineDiagram />
         <BulletList
@@ -115,8 +115,19 @@ export default function DietaryRecommendation() {
           <AvoidRecallChart data={avoidRecallData} />
         </div>
         <p className="lede">
-          Yes: avoid-recall rises from 53.7% (LLM only) to 77.9% (full pipeline); P1 vs. P3 is significant (p = 0.0002).
+          Yes: avoid-recall rises from 53.7% (LLM only) to 68.4% with retrieval and 77.9% with the rule engine. Each
+          layer catches significantly more risky foods than the one before it (paired permutation tests, Holm-corrected).
         </p>
+        <Collapsible title="How the test was kept fair">
+          <BulletList
+            items={[
+              "Used a strong model (Llama 3.3 70B) on purpose. A weak model leaves easy gaps, so any gain could just be patching a bad model. A strong baseline makes the test harder.",
+              "Held the patient, the food, and the model fixed across all three pipelines.",
+              "Used verified food labels instead of photo recognition, so vision errors could not affect the comparison.",
+              "Ran a power analysis first, then added 400 new patients so every pairwise comparison had enough data (95 genuinely risky foods).",
+            ]}
+          />
+        </Collapsible>
         <Collapsible title="Robustness check">
           <BulletList
             items={[
@@ -174,19 +185,28 @@ export default function DietaryRecommendation() {
       <Section id="contribution" title="6. My contribution">
         <BulletList
           items={[
-            "Built the pipeline combining structured health data, food-image inputs, and NHANES/FNDDS nutrition data.",
+            "Built the end-to-end pipeline joining NHANES patient health data with FNDDS nutrition records, tagged with 19 clinical nutrition rules.",
             "Implemented the GraphRAG retrieval that grounds recommendations in real nutrition records.",
-            "Designed and ran the ablation study comparing LLM-only, +GraphRAG, and +rule-engine pipelines on avoid-recall.",
+            "Designed and ran the ablation study comparing LLM-only, +GraphRAG, and +rule-engine pipelines on avoid-recall, including the power analysis that sized it.",
             "Ran the robustness checks (top-k sweeps, embedding-model comparison) to confirm the result wasn't a tuning artifact.",
-            "Found and fixed a documented limitation of keyword-matching evaluation via manual audit, before trusting any downstream result.",
+            "Caught a broken evaluation metric by auditing its output by hand, and replaced it with a structured verdict before trusting any result.",
           ]}
         />
       </Section>
 
-      <Section id="status" title="7. Status & next steps">
-        <p className="lede">
-          Unpublished, evaluation complete, write-up targeting ML4H/BioNLP. Codebase private (ongoing lab research).
+      <Section id="status" title="7. Next steps">
+        <p className="lede" style={{ marginBottom: "0.75rem" }}>
+          Large models are expensive to run. Phase 2 asks whether the guardrails still make advice safe on models
+          cheap enough to deploy.
         </p>
+        <BulletList
+          items={[
+            "Repeat the comparison on small open models (8B parameters or less) and several LLM backbones.",
+            "Scale to all 5,123 patients, including patients with several conditions whose rules conflict.",
+            "Test against prompting-only fixes (chain-of-thought, self-refine, self-consistency) to show the gain comes from the guardrails, not extra calls.",
+            "Add photo input and measure how much food-recognition errors cost in safety.",
+          ]}
+        />
       </Section>
     </section>
   );
