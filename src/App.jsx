@@ -11,6 +11,7 @@ import QuoteConversionModel from "./pages/projects/QuoteConversionModel.jsx";
 import WattWise from "./pages/projects/WattWise.jsx";
 import DietaryRecommendation from "./pages/projects/DietaryRecommendation.jsx";
 import AirbnbAnalysis from "./pages/projects/AirbnbAnalysis.jsx";
+import ABTestRecommender from "./pages/projects/ABTestRecommender.jsx";
 
 function ThemeToggle({ theme, onToggle }) {
   return (
@@ -152,6 +153,7 @@ function Shell() {
           <Route path="/projects/wattwise" element={<WattWise />} />
           <Route path="/projects/dietary-recommendation" element={<DietaryRecommendation />} />
           <Route path="/projects/airbnb-analysis" element={<AirbnbAnalysis />} />
+          <Route path="/projects/ab-test-recommender" element={<ABTestRecommender />} />
         </Routes>
       </main>
     </div>

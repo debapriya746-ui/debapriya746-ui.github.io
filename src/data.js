@@ -111,6 +111,24 @@ export const projects = [
     ],
   },
   {
+    slug: "ab-test-recommender",
+    title: "A/B Test: Does a New Recommendation Algorithm Increase Watch Time?",
+    category: "Experimentation & Statistical Inference",
+    date: "October 2025",
+    stack: ["Python", "SciPy", "statsmodels", "Power Analysis", "Plotly"],
+    summary:
+      "Analyzed a 322-customer A/B test of a new streaming recommender: a +9.67-minute gain that was not significant, a power analysis showing ~1,000 customers are needed, and a decision memo.",
+    sections: [
+      { id: "question", label: "The Question" },
+      { id: "sample", label: "Experiment & Sample" },
+      { id: "findings", label: "Findings" },
+      { id: "tenure", label: "Who Watched More" },
+      { id: "power", label: "Sample Size" },
+      { id: "recommendation", label: "Recommendation" },
+      { id: "limitations", label: "Limitations" },
+    ],
+  },
+  {
     slug: "dietary-recommendation",
     title: "Safer LLM Dietary Advice with Clinical Guardrails",
     category: "LLM, Multimodal & Agentic AI",
