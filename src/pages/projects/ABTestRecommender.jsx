@@ -20,6 +20,7 @@ export default function ABTestRecommender() {
         title="A/B Test: Does a New Recommendation Algorithm Increase Watch Time?"
         subtitle="A streaming service tested a new video-recommendation algorithm against its current one. We analyzed the experiment and wrote a decision memo for non-technical readers. A team of three."
         stack={["Python", "pandas", "SciPy", "statsmodels", "Plotly", "Power Analysis"]}
+        repoUrl="https://github.com/debapriya746-ui/ab-test-recommender-watch-time"
       />
 
       <MetricGrid
