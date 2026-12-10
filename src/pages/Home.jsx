@@ -1,22 +1,7 @@
 import { Link } from "react-router-dom";
-import { profile, projects } from "../data.js";
-
-function groupByCategory(items) {
-  const groups = [];
-  const seen = new Map();
-  for (const item of items) {
-    if (!seen.has(item.category)) {
-      seen.set(item.category, []);
-      groups.push(item.category);
-    }
-    seen.get(item.category).push(item);
-  }
-  return groups.map((category) => ({ category, items: seen.get(category) }));
-}
+import { profile } from "../data.js";
 
 export default function Home() {
-  const grouped = groupByCategory(projects);
-
   return (
     <section className="page">
       <div className="about-hero home-hero">
@@ -24,13 +9,17 @@ export default function Home() {
           <p className="section-label">Data Science Portfolio</p>
           <h1 className="about-name">{profile.name}</h1>
           <p className="about-tagline">{profile.tagline}</p>
-          <p className="lede">{profile.homeIntro}</p>
+          {profile.homeIntro.map((para, i) => (
+            <p className="lede" key={i}>{para}</p>
+          ))}
           <div className="about-meta-row">
             <span>{profile.availability}</span>
           </div>
-          <a className="about-resume-btn" href={profile.resumeUrl} download>
-            Download Resume ↓
-          </a>
+          <div className="home-cta-row">
+            <Link className="about-resume-btn" to="/projects">
+              View my projects →
+            </Link>
+          </div>
         </div>
         <img
           className="profile-photo profile-photo--about"
@@ -57,23 +46,6 @@ export default function Home() {
           </a>
         </div>
       </div>
-
-      {grouped.map(({ category, items }) => (
-        <div className="project-block" key={category}>
-          <p className="home-category-title">{category}</p>
-          <ul className="home-project-list">
-            {items.map((p) => (
-              <li key={p.slug}>
-                <Link className="home-project-link" to={`/projects/${p.slug}`}>
-                  {p.title}
-                </Link>
-                {": "}
-                <span className="home-project-summary">{p.summary}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
     </section>
   );
 }

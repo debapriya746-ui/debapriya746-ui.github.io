@@ -4,12 +4,13 @@ export const profile = {
   email: "debapriya746@gmail.com",
   linkedin: "https://www.linkedin.com/in/debapriya-chatterjee99/",
   github: "https://github.com/debapriya746-ui",
-  resumeUrl: "/resume/Debapriya_Chatterjee_Resume.pdf",
   photo: "/profile/debapriya.jpg",
   tagline: "Turning messy data into decisions people can trust.",
-  availability: "Graduating December 2026 · open to full-time Data Scientist roles",
-  homeIntro:
-    "I'm a data scientist finishing my M.S. in Data Science at UConn, after three years of experimental physics research. I build end-to-end models, from insurance risk and quote conversion to climate forecasting and LLM systems, and I care as much about validating them honestly as about the score.",
+  availability: "Open to full-time Data Science, Analytics & AI/ML roles · January 2027",
+  homeIntro: [
+    "I'm completing my M.S. in Data Science at UConn, where I work on predictive modeling, statistical experiments, and AI evaluation. Most recently, I combined retrieval and clinical rules with an LLM, improving the detection of risky food recommendations from 53.7% to 77.9%.",
+    "Before moving into data science, I spent three years working with experimental data at the Indian Association for the Cultivation of Science. I built Python pipelines to collect experimental data from lab instruments, used Pandas to clean and join raw, noisy datasets, and analyzed magnetic, thermal, and transport data for 13 single-crystal materials to identify trends, anomalies, and phase transitions.",
+  ],
   intro: [
     "I'm a Master's student in Data Science at the University of Connecticut with a background in experimental physics and over three years of research experience in condensed matter physics. My work combines statistical modeling, machine learning, and scientific reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
   ],
@@ -54,6 +55,7 @@ export const experience = [
 export const projects = [
   {
     slug: "quote-conversion-model",
+    shortTitle: "Quote Conversion",
     title: "Predicting Which Auto-Insurance Quotes Become Policies",
     category: "Machine Learning, Predictive Modeling & Forecasting",
     date: "November 2026",
@@ -74,6 +76,7 @@ export const projects = [
   },
   {
     slug: "climate-forecasting",
+    shortTitle: "Climate Forecasting",
     title: "Dual-Stream Climate Forecasting: India 2025",
     category: "Machine Learning, Predictive Modeling & Forecasting",
     date: "November 2025",
@@ -93,6 +96,7 @@ export const projects = [
   },
   {
     slug: "travelers-subrogation-model",
+    shortTitle: "Claim Subrogation",
     title: "Finding Recoverable Auto-Insurance Claims (Subrogation)",
     category: "Machine Learning, Predictive Modeling & Forecasting",
     date: "October 2025",
@@ -112,6 +116,7 @@ export const projects = [
   },
   {
     slug: "ab-test-recommender",
+    shortTitle: "A/B Test",
     title: "A/B Test: Does a New Recommendation Algorithm Increase Watch Time?",
     category: "Experimentation & Statistical Inference",
     date: "October 2025",
@@ -130,6 +135,7 @@ export const projects = [
   },
   {
     slug: "dietary-recommendation",
+    shortTitle: "LLM Dietary Guardrails",
     title: "Safer LLM Dietary Advice with Clinical Guardrails",
     category: "LLM, Multimodal & Agentic AI",
     date: "UConn MINDS Lab",
@@ -148,6 +154,7 @@ export const projects = [
   },
   {
     slug: "airbnb-analysis",
+    shortTitle: "Airbnb Market Analysis",
     title: "Airbnb Global Market Analysis",
     category: "Data Visualization & Analytics",
     date: "December 2025",
@@ -165,6 +172,7 @@ export const projects = [
   },
   {
     slug: "wattwise",
+    shortTitle: "WattWise",
     title: "WattWise: Electricity Bill Estimator",
     category: "LLM, Multimodal & Agentic AI",
     date: "2026",

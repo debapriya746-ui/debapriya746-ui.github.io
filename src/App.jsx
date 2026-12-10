@@ -73,7 +73,7 @@ function Sidebar({ theme, onToggleTheme, isOpen, onClose }) {
                         className={({ isActive }) => `nav-subitem ${isActive ? "active" : ""}`}
                         onClick={onClose}
                       >
-                        {p.title}
+                        {p.shortTitle || p.title}
                       </NavLink>
                     ))}
                   </div>

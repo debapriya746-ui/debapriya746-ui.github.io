@@ -191,6 +191,14 @@ a {
   gap: 1rem;
 }
 
+/* home page: primary + secondary buttons */
+.home-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 /* home page: contact links */
 .home-contact {
   margin: 1.75rem 0 2.5rem;
