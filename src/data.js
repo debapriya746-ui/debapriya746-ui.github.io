@@ -5,6 +5,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/debapriya-chatterjee99/",
   github: "https://github.com/debapriya746-ui",
   photo: "/profile/debapriya.jpg",
+  resumeUrl: "/resume/Debapriya_Chatterjee_Resume.pdf",
   tagline: "Turning messy data into decisions people can trust.",
   availability: "Open to full-time Data Science, Analytics & AI/ML roles · January 2027",
   homeIntro: [
@@ -12,7 +13,7 @@ export const profile = {
     "Before moving into data science, I spent three years working with experimental data at the Indian Association for the Cultivation of Science. I built Python pipelines to collect experimental data from lab instruments, used Pandas to clean and join raw, noisy datasets, and analyzed magnetic, thermal, and transport data for 13 single-crystal materials to identify trends, anomalies, and phase transitions.",
   ],
   intro: [
-    "I'm a Master's student in Data Science at the University of Connecticut with a background in experimental physics and over three years of research experience in condensed matter physics. My work combines statistical modeling, machine learning, and scientific reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
+    "I'm a Master's student in Data Science at the University of Connecticut with a background in experimental physics and three years of hands-on experience analyzing experimental data. My work combines statistical modeling, machine learning, and sound statistical reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
   ],
 };
 
@@ -31,7 +32,7 @@ export const aboutSections = [
 export const strengths = [
   {
     title: "Statistical Modeling & Data Analysis",
-    text: "I can clean, combine and validate datasets, then use statistical analysis and statistical modeling, including regression and statistical tests, to find patterns that answer a business or research question.",
+    text: "I can clean, combine and validate datasets, then use statistical analysis and statistical modeling, including regression and statistical tests, to find patterns that answer a business question.",
     evidence: [
       { label: "Claim Subrogation", slug: "travelers-subrogation-model" },
       { label: "Climate Forecasting", slug: "climate-forecasting" },

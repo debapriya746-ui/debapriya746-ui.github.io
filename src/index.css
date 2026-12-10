@@ -199,6 +199,24 @@ a {
   gap: 0.75rem;
 }
 
+.home-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.home-secondary-btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
 /* home page: contact links */
 .home-contact {
   margin: 1.75rem 0 2.5rem;

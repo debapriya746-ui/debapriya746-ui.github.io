@@ -19,6 +19,9 @@ export default function AboutMe() {
             <span className="about-meta-dot">·</span>
             <span>M.S. Data Science, UConn</span>
           </div>
+          <a className="about-resume-btn" href={profile.resumeUrl} download>
+            Download Resume ↓
+          </a>
         </div>
         <img
           className="profile-photo profile-photo--about"

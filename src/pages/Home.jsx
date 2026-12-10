@@ -19,6 +19,9 @@ export default function Home() {
             <Link className="about-resume-btn" to="/projects">
               View my projects →
             </Link>
+            <a className="home-secondary-btn" href={profile.resumeUrl} download>
+              Download Resume ↓
+            </a>
           </div>
         </div>
         <img
