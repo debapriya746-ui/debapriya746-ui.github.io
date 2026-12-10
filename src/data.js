@@ -20,9 +20,42 @@ export const profile = {
 // sections list drives its own in-page nav.
 export const aboutSections = [
   { id: "intro", label: "Intro" },
+  { id: "strengths", label: "What I Bring" },
   { id: "experience", label: "Experience" },
   { id: "education", label: "Education" },
   { id: "skills", label: "Skills" },
+];
+
+// "What I bring to a team" cards on the About page. Each claim points to
+// the project pages that back it up.
+export const strengths = [
+  {
+    title: "Statistical Modeling & Data Analysis",
+    text: "I can clean, combine and validate datasets, then use statistical analysis and statistical modeling, including regression and statistical tests, to find patterns that answer a business or research question.",
+    evidence: [
+      { label: "Claim Subrogation", slug: "travelers-subrogation-model" },
+      { label: "Climate Forecasting", slug: "climate-forecasting" },
+    ],
+  },
+  {
+    title: "Predictive Modeling, Machine Learning & A/B Testing",
+    text: "I can build and compare machine learning models for predictive modeling, such as claim recovery and quote conversion. I can also analyze A/B tests and run a power analysis to check whether an observed improvement is supported by the data.",
+    evidence: [
+      { label: "Claim Subrogation", slug: "travelers-subrogation-model" },
+      { label: "Quote Conversion", slug: "quote-conversion-model" },
+      { label: "A/B Test", slug: "ab-test-recommender" },
+    ],
+  },
+  {
+    title: "LLM Evaluation, RAG & Guardrails",
+    text: "I can build LLM applications with RAG and rule-based guardrails to reduce hallucination, evaluate their outputs, and find problems in the evaluation method itself.",
+    evidence: [{ label: "LLM Dietary Guardrails", slug: "dietary-recommendation" }],
+  },
+  {
+    title: "Data Visualization & Communication",
+    text: "I can turn analysis into Tableau dashboards and clear explanations for non-technical audiences. My team's Airbnb dashboards won 1st place in my data visualization and storytelling course, and I taught weekly problem sessions for 20 students.",
+    evidence: [{ label: "Airbnb Market Analysis", slug: "airbnb-analysis" }],
+  },
 ];
 
 export const experience = [

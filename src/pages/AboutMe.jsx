@@ -1,4 +1,5 @@
-import { profile, experience, skills, education } from "../data.js";
+import { Link } from "react-router-dom";
+import { profile, strengths, experience, skills, education } from "../data.js";
 
 export default function AboutMe() {
   return (
@@ -14,7 +15,7 @@ export default function AboutMe() {
           <div className="about-meta-row">
             <span>{profile.role}</span>
             <span className="about-meta-dot">·</span>
-            <span>3+ yrs research experience</span>
+            <span>3+ yrs working with experimental data</span>
             <span className="about-meta-dot">·</span>
             <span>M.S. Data Science, UConn</span>
           </div>
@@ -25,6 +26,28 @@ export default function AboutMe() {
           alt={profile.name}
           onError={(e) => { e.currentTarget.style.display = "none"; }}
         />
+      </div>
+
+      <div className="about-section" id="strengths">
+        <p className="about-section-title">What I Bring to a Team</p>
+        <div className="strength-grid">
+          {strengths.map((s, i) => (
+            <div className="strength-card" key={s.title}>
+              <p className="strength-num">{String(i + 1).padStart(2, "0")}</p>
+              <p className="strength-title">{s.title}</p>
+              <p className="strength-text">{s.text}</p>
+              <p className="strength-evidence">
+                See:{" "}
+                {s.evidence.map((e, j) => (
+                  <span key={e.slug}>
+                    {j > 0 && ", "}
+                    <Link to={`/projects/${e.slug}`}>{e.label}</Link>
+                  </span>
+                ))}
+              </p>
+            </div>
+          ))}
+        </div>
       </div>
 
       <div className="about-section" id="experience">
