@@ -7,13 +7,12 @@ export const profile = {
   photo: "/profile/debapriya.jpg",
   resumeUrl: "/resume/Debapriya_Chatterjee_Resume.pdf",
   tagline: "Turning messy data into decisions people can trust.",
-  availability: "Open to full-time Data Science, Analytics & AI/ML roles · January 2027",
+  availability: "Graduating December 2026 · Open to full-time Data Scientist roles",
   homeIntro: [
-    "I'm completing my M.S. in Data Science at UConn, where I work on predictive modeling, statistical experiments, and AI evaluation. Most recently, I combined retrieval and clinical rules with an LLM, improving the detection of risky food recommendations from 53.7% to 77.9%.",
-    "Before moving into data science, I spent three years working with experimental data at the Indian Association for the Cultivation of Science. I built Python pipelines to collect experimental data from lab instruments, used Pandas to clean and join raw, noisy datasets, and analyzed magnetic, thermal, and transport data for 13 single-crystal materials to identify trends, anomalies, and phase transitions.",
+    "I'm a Master's student in Data Science at the University of Connecticut, with a background in physics and three years of hands-on experience analyzing experimental data. I build end-to-end models, from insurance risk and quote conversion to climate forecasting and LLM systems, with a focus on rigorous evaluation and reliable results.",
   ],
   intro: [
-    "I'm a Master's student in Data Science at the University of Connecticut with a background in experimental physics and three years of hands-on experience analyzing experimental data. My work combines statistical modeling, machine learning, and sound statistical reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
+    "My work combines statistical modeling, machine learning, and sound statistical reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
   ],
 };
 
@@ -32,7 +31,7 @@ export const aboutSections = [
 export const strengths = [
   {
     title: "Statistical Modeling & Data Analysis",
-    text: "I can clean, combine and validate datasets, then use statistical analysis and statistical modeling, including regression and statistical tests, to find patterns that answer a business question.",
+    text: "I clean and validate data, then use statistical analysis and statistical modeling to answer business questions.",
     evidence: [
       { label: "Claim Subrogation", slug: "travelers-subrogation-model" },
       { label: "Climate Forecasting", slug: "climate-forecasting" },
@@ -40,7 +39,7 @@ export const strengths = [
   },
   {
     title: "Predictive Modeling, Machine Learning & A/B Testing",
-    text: "I can build and compare machine learning models for predictive modeling, such as claim recovery and quote conversion. I can also analyze A/B tests and run a power analysis to check whether an observed improvement is supported by the data.",
+    text: "I build machine learning models for predictive modeling and use A/B tests and power analysis to check whether an improvement is real.",
     evidence: [
       { label: "Claim Subrogation", slug: "travelers-subrogation-model" },
       { label: "Quote Conversion", slug: "quote-conversion-model" },
@@ -49,12 +48,12 @@ export const strengths = [
   },
   {
     title: "LLM Evaluation, RAG & Guardrails",
-    text: "I can build LLM applications with RAG and rule-based guardrails to reduce hallucination, evaluate their outputs, and find problems in the evaluation method itself.",
+    text: "I build LLM applications with RAG and guardrails to reduce hallucination, and evaluate their outputs.",
     evidence: [{ label: "LLM Dietary Guardrails", slug: "dietary-recommendation" }],
   },
   {
     title: "Data Visualization & Communication",
-    text: "I can turn analysis into Tableau dashboards and clear explanations for non-technical audiences. My team's Airbnb dashboards won 1st place in my data visualization and storytelling course, and I taught weekly problem sessions for 20 students.",
+    text: "I turn analysis into Tableau dashboards and clear explanations for non-technical audiences. My team's Airbnb dashboards won 1st place in my data visualization course.",
     evidence: [{ label: "Airbnb Market Analysis", slug: "airbnb-analysis" }],
   },
 ];
@@ -64,10 +63,9 @@ export const experience = [
     title: "Graduate Researcher",
     org: "UConn MINDS Lab",
     date: "May 2026 – Present",
-    sub: "Safer LLM Dietary Advice with Clinical Guardrails",
+    sub: null,
     bullets: [
-      "Built LLM pipelines that recommend foods for patients with chronic conditions, using NHANES health data and FNDDS nutrition records.",
-      "Added GraphRAG retrieval and a clinical rule engine; together they raised the share of risky foods correctly flagged from 53.7% to 77.9%.",
+      "Built and evaluated LLM pipelines with GraphRAG retrieval and a clinical rule engine on NHANES patient data, raising recall of risky foods from 53.7% to 77.9%.",
       "Caught a broken evaluation metric through a manual audit and replaced it before trusting any result.",
     ],
   },
@@ -77,9 +75,8 @@ export const experience = [
     date: "Aug 2022 – Aug 2025",
     sub: null,
     bullets: [
-      "Cleaned and analyzed magnetic, thermal, and transport measurement data in Python.",
-      "Applied linear/nonlinear regression and spline fitting to model temperature- and field-dependent trends.",
-      "Converted raw instrument output into derived variables for analysis and visualization.",
+      "Built Python pipelines to collect, clean and analyze magnetic, thermal and transport data for 13 materials.",
+      "Applied regression and spline fitting to find trends, anomalies and phase transitions.",
     ],
   },
 ];
@@ -232,19 +229,19 @@ export const skills = [
   },
   {
     group: "Libraries",
-    items: ["NumPy", "Pandas", "SciPy", "Scikit-learn", "statsmodels", "LightGBM", "XGBoost", "CatBoost", "Optuna", "SHAP", "Matplotlib", "Seaborn"],
-  },
-  {
-    group: "Tools",
-    items: ["Tableau", "Excel", "Streamlit", "VS Code", "Git & GitHub Actions", "Google Colab", "Claude Code"],
-  },
-  {
-    group: "Generative AI & LLMs",
-    items: ["Graph-RAG", "RAG", "Prompt Engineering", "LLM Evaluation", "Google ADK", "Model Context Protocol (MCP)"],
+    items: ["Pandas", "NumPy", "SciPy", "Scikit-learn", "statsmodels", "LightGBM", "XGBoost", "CatBoost", "Optuna", "SHAP", "Matplotlib", "Seaborn"],
   },
   {
     group: "Machine Learning & Statistics",
-    items: ["Classification", "Regression", "Clustering", "Neural Networks", "SARIMA", "A/B Testing", "Probability", "Statistical Tests"],
+    items: ["Statistical Analysis", "Statistical Modeling", "Predictive Modeling", "A/B Testing", "Regression", "Classification", "Clustering", "Time Series (SARIMA)", "Neural Networks"],
+  },
+  {
+    group: "Generative AI & LLMs",
+    items: ["RAG", "Graph-RAG", "LLM Evaluation", "Prompt Engineering", "Google ADK", "MCP"],
+  },
+  {
+    group: "Tools",
+    items: ["Tableau", "Excel", "Streamlit", "Git & GitHub Actions", "Google Colab", "Claude Code"],
   },
 ];
 
@@ -254,13 +251,13 @@ export const education = [
     sub: "M.S. Data Science · GPA 3.94/4.00",
     date: "Dec 2026",
     bullets: [
-      "Relevant coursework: Machine Learning, Applied Statistics, Data Mining, Causal Inference, Time Series, Data Visualization, Data Ethics & Equity.",
+      "Coursework: Machine Learning, Applied Statistics, Causal Inference, Time Series, Data Mining, Data Visualization.",
     ],
   },
   {
     title: "University of Burdwan",
-    sub: "M.S. Physics · B.S. Physics with Mathematics & Chemistry",
-    date: "2019 · 2017",
+    sub: "M.S. Physics (2019) · B.S. Physics with Mathematics & Chemistry (2017)",
+    date: "2019",
     bullets: [],
   },
 ];

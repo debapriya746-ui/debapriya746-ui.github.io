@@ -6,21 +6,12 @@ export default function AboutMe() {
     <section className="page">
       <div className="about-hero" id="intro">
         <div className="about-hero-copy">
-          <p className="section-label">About</p>
-          <h1 className="about-name">{profile.name}</h1>
-          <p className="about-tagline">{profile.tagline}</p>
+          <h1 className="about-name">About Me</h1>
           {profile.intro.map((p, i) => (
             <p className="lede" key={i}>{p}</p>
           ))}
-          <div className="about-meta-row">
-            <span>{profile.role}</span>
-            <span className="about-meta-dot">·</span>
-            <span>3+ yrs working with experimental data</span>
-            <span className="about-meta-dot">·</span>
-            <span>M.S. Data Science, UConn</span>
-          </div>
           <a className="about-resume-btn" href={profile.resumeUrl} download>
-            Download Resume ↓
+            Resume ↓
           </a>
         </div>
         <img
@@ -109,10 +100,6 @@ export default function AboutMe() {
           </p>
         ))}
       </div>
-
-      <p className="footer-note">
-        © {new Date().getFullYear()} {profile.name}. Built with React, deployed on GitHub Pages.
-      </p>
     </section>
   );
 }
