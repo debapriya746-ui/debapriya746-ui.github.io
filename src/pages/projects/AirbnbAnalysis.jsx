@@ -8,6 +8,8 @@ export default function AirbnbAnalysis() {
         subtitle="Finds what drives Airbnb price and guest satisfaction, for investors, hosts, and tourists. A 5-person team project."
         stack={["Tableau", "Data Cleaning", "Statistical Analysis", "Feature Engineering", "Data Storytelling"]}
         status="1st Place"
+        liveUrl="https://public.tableau.com/views/AirbnbGlobalMarketAnalysis_17970908095430/DashboardAmenities?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+        liveLabel="Live Tableau dashboard ↗"
       />
 
       <MetricGrid
@@ -38,13 +40,16 @@ export default function AirbnbAnalysis() {
 
       <Section id="data-cleaning" title="2. Data & cleaning">
         <p className="lede">
-          10 cities, 250K listings, cleaned natively in Tableau, no external scripting.
+          The raw data was a 2021 snapshot of about 250,000 listings across 10 cities, plus 5 million
+          historical reviews. After the three filters below, 166,000 listings were left for analysis.
+          All cleaning was done in Tableau, with no external scripting.
         </p>
         <BulletList
           items={[
-            "Standardized prices to USD with a custom exchange-rate table.",
-            "Filtered to minimum-nights ≤ 29 (short-term rentals only) and capped price at $5,000 to remove outliers.",
-            "Dropped listings missing a review score, leaving 166,000 clean observations.",
+            "Converted every price from its local currency to USD with a custom exchange-rate table, and joined the review history to the listings.",
+            "Dropped listings with no review score. Review score is one of our two target variables, and rows missing it were usually unreliable in other fields too.",
+            "Kept only listings with a minimum stay of 29 nights or less. Longer minimum stays usually carry monthly prices, which can't be compared with nightly ones, so the analysis covers short-term rentals.",
+            "Capped price at $5,000 a night. The few listings above that looked like input errors, and the cap removed them while keeping almost all the data.",
           ]}
         />
       </Section>
@@ -99,13 +104,13 @@ export default function AirbnbAnalysis() {
 
       <Section id="research-comparison" title="5. External research">
         <p className="lede">
-          Findings partly agree, partly clash with prior academic work: a 2020 LA/NY study also found ratings rarely predict price, but a 2025 Madeira study found superhost status did, likely a single-market effect that washes out across 10 cities.
+          Findings partly agree, partly clash with prior academic work: a 2020 LA/NY study also found ratings rarely predict price, but a 2025 study of Porto, Portugal found superhost status did, likely a single-market effect that washes out across 10 cities.
         </p>
         <Collapsible title="Studies cited">
           <BulletList
             items={[
               "Hong & Yoo (2020), MGWR regression on ~44K LA/NY listings, MDPI Sustainability.",
-              "Almeida et al. (2025), hedonic/spatial regression on Madeira listings, MDPI.",
+              "Almeida et al. (2025), hedonic/spatial regression on Porto, Portugal listings (University of Madeira), MDPI.",
             ]}
           />
         </Collapsible>
