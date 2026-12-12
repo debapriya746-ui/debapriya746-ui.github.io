@@ -25,9 +25,9 @@ export default function ABTestRecommender() {
 
       <MetricGrid
         metrics={[
-          { value: "322", label: "customers in the experiment" },
+          { value: "323", label: "customers in the experiment" },
           { value: "37%", label: "assigned to the new algorithm" },
-          { value: "+9.67", label: "minutes of watch time (not significant)" },
+          { value: "+7.9%", label: "watch time (+9.67 min a day, not significant)" },
           { value: "~1,000", label: "customers needed for a reliable answer" },
         ]}
       />
@@ -36,7 +36,7 @@ export default function ABTestRecommender() {
         <p>In short</p>
         <BulletList
           items={[
-            "Customers shown the new algorithm watched 9.67 minutes more per day on average, but the difference was not statistically significant (p = 0.089).",
+            "Customers shown the new algorithm watched 9.67 minutes more per day on average (a 7.9% lift), but the difference was not statistically significant (p = 0.089).",
             "The gain appeared mainly among newer customers, who made up 63% of the sample. For long-time customers, the current algorithm did as well or better.",
             "Recommendation: don't replace the current algorithm yet. Rerun the test with at least 1,000 customers over a month.",
           ]}

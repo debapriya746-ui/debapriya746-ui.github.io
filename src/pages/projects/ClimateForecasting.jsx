@@ -16,7 +16,7 @@ export default function ClimateForecasting() {
     <section className="page case-study">
       <Hero
         title="Dual-Stream Climate Forecasting: India 2025"
-        subtitle="Forecasting monthly temperature and precipitation for 10 Indian cities with two purpose-built models."
+        subtitle="Forecasting monthly temperature and precipitation for 10 Indian cities with two purpose-built models, both tested against simple seasonal baselines."
         stack={["Python", "SARIMA", "Gradient Boosting", "Tweedie", "statsmodels"]}
         repoUrl="https://github.com/debapriya746-ui/India-Climate-Forecasting-2025"
       />
@@ -144,7 +144,6 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
             { value: "2 / 10", label: "Cities where SARIMA beat a monthly average", note: "2024 holdout" },
             { value: "1.93", label: "Derived Tweedie power", note: "confirms Poisson-Gamma fit" },
             { value: "7 / 10", label: "Cities passed residual checks" },
-            { value: "+0.7° / −0.8°", label: "Divergent 25-yr trend", note: "Bangalore vs. Jaipur" },
           ]}
         />
         <BulletList
@@ -262,7 +261,7 @@ df['month_cos'] = np.cos(2 * np.pi * df['month'] / 12) # cyclical month: keeps D
         <BulletList
           items={[
             "Rainfall is zero-inflated (up to 26% dry months) and heavily over-dispersed, justifying a Poisson/Tweedie booster over regression.",
-            "25-year trends diverge: Bangalore +0.7°C, Jaipur -0.8°C. Warming is not uniform.",
+            "A plain monthly average beat both models in most cities. For stable seasonal series, a strong baseline should be the first thing tested.",
           ]}
         />
       </Section>

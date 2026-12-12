@@ -91,18 +91,18 @@ export default function DietaryRecommendation() {
           ]}
         />
         <p className="lede" style={{ margin: "1rem 0 0.5rem" }}>
-          High cholesterol is the most common condition in the eligible cohort, anemia the least:
+          High cholesterol is the most common condition in the cohort, anemia the least. Many patients have
+          more than one condition, so the counts add up to more than the number of patients:
         </p>
         <FeatureImportanceChart
-          metricLabel="Share of cohort"
-          unit="%"
+          metricLabel="Patients"
           labelWidth={170}
           data={[
-            { feature: "High Cholesterol (n=3,250)", importance: 39.9 },
-            { feature: "Obesity (n=2,524)", importance: 31.0 },
-            { feature: "Diabetes (n=1,296)", importance: 15.9 },
-            { feature: "Hypertension (n=1,102)", importance: 13.5 },
-            { feature: "Anemia (n=696)", importance: 8.5 },
+            { feature: "High Cholesterol (3,250)", importance: 3250 },
+            { feature: "Obesity (2,524)", importance: 2524 },
+            { feature: "Diabetes (1,296)", importance: 1296 },
+            { feature: "Hypertension (1,102)", importance: 1102 },
+            { feature: "Anemia (696)", importance: 696 },
           ]}
         />
       </Section>
@@ -202,7 +202,7 @@ export default function DietaryRecommendation() {
         <BulletList
           items={[
             "Repeat the comparison on small open models (8B parameters or less) and several LLM backbones.",
-            "Scale to all 5,123 patients, including patients with several conditions whose rules conflict.",
+            "Handle patients with several conditions whose rules conflict.",
             "Test against prompting-only fixes (chain-of-thought, self-refine, self-consistency) to show the gain comes from the guardrails, not extra calls.",
             "Add photo input and measure how much food-recognition errors cost in safety.",
           ]}

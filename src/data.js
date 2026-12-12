@@ -7,9 +7,9 @@ export const profile = {
   photo: "/profile/debapriya.jpg",
   resumeUrl: "/resume/Debapriya_Chatterjee_Resume.pdf",
   tagline: "Turning messy data into decisions people can trust.",
-  availability: "Graduating December 2026 · Open to full-time Data Scientist roles",
+  availability: "M.S. Data Science, UConn · Dec 2026 · Open to full-time Data Scientist roles",
   homeIntro: [
-    "I'm a Master's student in Data Science at the University of Connecticut, with a background in physics and three years of hands-on experience analyzing experimental data. I build end-to-end models, from insurance risk and quote conversion to climate forecasting and LLM systems, with a focus on rigorous evaluation and reliable results.",
+    "I'm a data scientist with an M.S. in Data Science from the University of Connecticut (Dec 2026), a background in physics, and three years of hands-on experience analyzing experimental data. I build end-to-end models, from insurance risk and quote conversion to climate forecasting and LLM systems, with a focus on rigorous evaluation and reliable results.",
   ],
   intro: [
     "My work combines statistical modeling, machine learning, and sound statistical reasoning to solve real-world problems, from climate forecasting and healthcare AI to energy analytics. I enjoy building end-to-end data science solutions that are not only technically rigorous but also interpretable, deployable, and impactful.",
@@ -61,7 +61,7 @@ export const strengths = [
 export const experience = [
   {
     title: "Graduate Researcher",
-    org: "UConn MINDS Lab",
+    org: "UConn MINDS Lab (Independent Study)",
     date: "May 2026 – Present",
     sub: null,
     bullets: [
@@ -79,17 +79,45 @@ export const experience = [
       "Applied regression and spline fitting to find trends, anomalies and phase transitions.",
     ],
   },
+  {
+    title: "Teaching Assistant",
+    org: "Indian Association for the Cultivation of Science, Kolkata, India",
+    date: "Aug 2023 – Jul 2024",
+    sub: null,
+    bullets: [
+      "Mentored 20 bachelor's and master's students in condensed matter physics through weekly problem sessions.",
+    ],
+  },
 ];
 
 // Lightweight index used by the Projects list page.
 // Full detail for each lives in its own page component under src/pages/projects/.
 export const projects = [
   {
+    slug: "dietary-recommendation",
+    shortTitle: "LLM Dietary Guardrails",
+    title: "Safer LLM Dietary Advice with Clinical Guardrails",
+    category: "LLM, Multimodal & Agentic AI",
+    date: "May 2026 – Present",
+    stack: ["Python", "Llama 3.3 70B", "GraphRAG", "Rule Engine"],
+    summary:
+      "Added GraphRAG retrieval and a clinical rule engine to an LLM, raising the share of risky foods it correctly flags from 53.7% to 77.9%.",
+    sections: [
+      { id: "business-context", label: "Business Context" },
+      { id: "approach", label: "Approach" },
+      { id: "data", label: "Data" },
+      { id: "ablation-study", label: "Ablation Study" },
+      { id: "method-limitation", label: "Where a Method Broke Down" },
+      { id: "contribution", label: "My Contribution" },
+      { id: "status", label: "Next Steps" },
+    ],
+  },
+  {
     slug: "quote-conversion-model",
     shortTitle: "Quote Conversion",
     title: "Predicting Which Auto-Insurance Quotes Become Policies",
     category: "Machine Learning, Predictive Modeling & Forecasting",
-    date: "November 2026",
+    date: "Nov 2026",
     stack: ["Python", "CatBoost", "XGBoost", "Explainable Boosting", "Nested CV"],
     summary:
       "Trained on 29,496 auto-insurance quotes to rank how likely each customer is to buy, using CatBoost, XGBoost and explainable boosting.",
@@ -106,11 +134,48 @@ export const projects = [
     ],
   },
   {
+    slug: "wattwise",
+    shortTitle: "WattWise",
+    title: "WattWise: Electricity Bill Estimator",
+    category: "LLM, Multimodal & Agentic AI",
+    date: "Oct 2026",
+    stack: ["Python", "Google ADK", "Groq / LiteLLM", "MCP", "Agent Evals", "Observability", "CI/CD"],
+    summary:
+      "An AI agent that calls real tools to estimate electricity bills, with code-enforced guardrails, an eval harness, and a no-LLM wizard fallback.",
+    sections: [
+      { id: "architecture", label: "Architecture" },
+      { id: "guardrails", label: "Guardrails" },
+      { id: "evaluation", label: "Evaluation & Observability" },
+      { id: "real-run", label: "A Real Run" },
+      { id: "weather-modeling", label: "Weather Modeling" },
+      { id: "the-app", label: "The App" },
+      { id: "testing", label: "Testing & Deployment" },
+    ],
+  },
+  {
+    slug: "airbnb-analysis",
+    shortTitle: "Airbnb Market Analysis",
+    title: "Airbnb Global Market Analysis",
+    category: "Data Visualization & Analytics",
+    date: "Dec 2025",
+    stack: ["Tableau", "Data Cleaning", "Statistical Analysis", "Feature Engineering", "Data Storytelling"],
+    summary:
+      "Analyzes 166K Airbnb listings across 10 global cities to find what drives price and guest satisfaction.",
+    sections: [
+      { id: "business-context", label: "Business Context" },
+      { id: "data-cleaning", label: "Data & Cleaning" },
+      { id: "visualizations", label: "Key Visualizations" },
+      { id: "insights", label: "Key Insights" },
+      { id: "research-comparison", label: "External Research" },
+      { id: "limitations", label: "Limitations" },
+    ],
+  },
+  {
     slug: "climate-forecasting",
     shortTitle: "Climate Forecasting",
     title: "Dual-Stream Climate Forecasting: India 2025",
     category: "Machine Learning, Predictive Modeling & Forecasting",
-    date: "November 2025",
+    date: "Nov 2025",
     stack: ["Python", "SARIMA", "Gradient Boosting", "Tweedie", "statsmodels"],
     summary:
       "Forecasts monthly temperature and precipitation for 10 Indian cities using 25 years of daily weather data, SARIMA, and gradient boosting.",
@@ -130,7 +195,7 @@ export const projects = [
     shortTitle: "Claim Subrogation",
     title: "Finding Recoverable Auto-Insurance Claims (Subrogation)",
     category: "Machine Learning, Predictive Modeling & Forecasting",
-    date: "October 2025",
+    date: "Oct – Nov 2025",
     stack: ["Python", "LightGBM", "Optuna", "Isotonic Calibration", "Repeated CV"],
     summary:
       "Trained on 17,999 auto claims to predict which ones can be recovered from the at-fault party, using LightGBM, isotonic calibration and a 1-SE threshold.",
@@ -150,10 +215,10 @@ export const projects = [
     shortTitle: "A/B Test",
     title: "A/B Test: Does a New Recommendation Algorithm Increase Watch Time?",
     category: "Experimentation & Statistical Inference",
-    date: "October 2025",
+    date: "Oct 2025",
     stack: ["Python", "SciPy", "statsmodels", "Power Analysis", "Plotly"],
     summary:
-      "Analyzed a 322-customer A/B test of a new streaming recommender: a +9.67-minute gain that was not significant, a power analysis showing ~1,000 customers are needed, and a decision memo.",
+      "Analyzed a 323-customer A/B test of a new streaming recommender: a +9.67-minute gain that was not significant, a power analysis showing ~1,000 customers are needed, and a decision memo.",
     sections: [
       { id: "question", label: "The Question" },
       { id: "sample", label: "Experiment & Sample" },
@@ -162,62 +227,6 @@ export const projects = [
       { id: "power", label: "Sample Size" },
       { id: "recommendation", label: "Recommendation" },
       { id: "limitations", label: "Limitations" },
-    ],
-  },
-  {
-    slug: "dietary-recommendation",
-    shortTitle: "LLM Dietary Guardrails",
-    title: "Safer LLM Dietary Advice with Clinical Guardrails",
-    category: "LLM, Multimodal & Agentic AI",
-    date: "UConn MINDS Lab",
-    stack: ["Python", "Llama 3.3 70B", "GraphRAG", "Rule Engine"],
-    summary:
-      "Added GraphRAG retrieval and a clinical rule engine to an LLM, raising the share of risky foods it correctly flags from 53.7% to 77.9%.",
-    sections: [
-      { id: "business-context", label: "Business Context" },
-      { id: "approach", label: "Approach" },
-      { id: "data", label: "Data" },
-      { id: "ablation-study", label: "Ablation Study" },
-      { id: "method-limitation", label: "Where a Method Broke Down" },
-      { id: "contribution", label: "My Contribution" },
-      { id: "status", label: "Next Steps" },
-    ],
-  },
-  {
-    slug: "airbnb-analysis",
-    shortTitle: "Airbnb Market Analysis",
-    title: "Airbnb Global Market Analysis",
-    category: "Data Visualization & Analytics",
-    date: "December 2025",
-    stack: ["Tableau", "Data Cleaning", "Statistical Analysis", "Feature Engineering", "Data Storytelling"],
-    summary:
-      "Analyzes 166K Airbnb listings across 10 global cities to find what drives price and guest satisfaction.",
-    sections: [
-      { id: "business-context", label: "Business Context" },
-      { id: "data-cleaning", label: "Data & Cleaning" },
-      { id: "visualizations", label: "Key Visualizations" },
-      { id: "insights", label: "Key Insights" },
-      { id: "research-comparison", label: "External Research" },
-      { id: "limitations", label: "Limitations" },
-    ],
-  },
-  {
-    slug: "wattwise",
-    shortTitle: "WattWise",
-    title: "WattWise: Electricity Bill Estimator",
-    category: "LLM, Multimodal & Agentic AI",
-    date: "2026",
-    stack: ["Python", "Google ADK", "Groq / LiteLLM", "MCP", "Agent Evals", "Observability", "CI/CD"],
-    summary:
-      "An AI agent that calls real tools to estimate electricity bills, with code-enforced guardrails, an eval harness, and a no-LLM wizard fallback.",
-    sections: [
-      { id: "architecture", label: "Architecture" },
-      { id: "guardrails", label: "Guardrails" },
-      { id: "evaluation", label: "Evaluation & Observability" },
-      { id: "real-run", label: "A Real Run" },
-      { id: "weather-modeling", label: "Weather Modeling" },
-      { id: "the-app", label: "The App" },
-      { id: "testing", label: "Testing & Deployment" },
     ],
   },
 ];
@@ -237,7 +246,7 @@ export const skills = [
   },
   {
     group: "Generative AI & LLMs",
-    items: ["RAG", "Graph-RAG", "LLM Evaluation", "Prompt Engineering", "Google ADK", "MCP"],
+    items: ["RAG", "Graph-RAG", "LLM Evaluation", "Embeddings", "Semantic Search", "FAISS", "Prompt Engineering", "Google ADK", "MCP"],
   },
   {
     group: "Tools",

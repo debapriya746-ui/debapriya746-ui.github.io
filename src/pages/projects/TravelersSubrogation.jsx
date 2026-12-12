@@ -93,7 +93,7 @@ export default function TravelersSubrogation() {
           rows={[
             ["Features", "Liability bands, true ages, money ratios, data-quality flags", "Each feature starts from a business idea"],
             ["Model", "LightGBM", "Many small decision trees. Handles text categories directly."],
-            ["Tuning", `Optuna, ${E.settings.trials} trials, ${E.settings.cv_folds}-fold CV`, "Searched the settings, including the weight on the rare class"],
+            ["Tuning", `Optuna, ${E.settings.trials} trials, ${E.settings.cv_folds}-fold stratified CV`, "Searched the settings, including the weight on the rare class"],
             ["Calibration", "5-fold isotonic regression", "Makes the score match the real chance. Section 7 shows the check."],
             ["Threshold", "1-SE rule over 5×5 repeated CV", "Picks the cut-off from a stable plateau, not a single lucky peak"],
             ["Testing", "Model and calibration refit on every training fold", "Every score comes from claims the model never saw"],
