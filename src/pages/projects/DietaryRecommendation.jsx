@@ -195,11 +195,12 @@ export default function DietaryRecommendation() {
 
       <Section id="status" title="7. Next steps">
         <p className="lede" style={{ marginBottom: "0.75rem" }}>
-          Large models are expensive to run. Phase 2 asks whether the guardrails still make advice safe on models
-          cheap enough to deploy.
+          Large models are expensive to run. The next question is whether the guardrails still make advice safe on
+          models cheap enough to deploy.
         </p>
         <BulletList
           items={[
+            "Measure how often safe foods are wrongly flagged, alongside the recall of risky foods.",
             "Repeat the comparison on small open models (8B parameters or less) and several LLM backbones.",
             "Handle patients with several conditions whose rules conflict.",
             "Test against prompting-only fixes (chain-of-thought, self-refine, self-consistency) to show the gain comes from the guardrails, not extra calls.",
