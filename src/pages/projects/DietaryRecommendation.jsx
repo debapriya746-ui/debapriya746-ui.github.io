@@ -15,7 +15,6 @@ export default function DietaryRecommendation() {
       <Hero
         title="Safer LLM Dietary Advice with Clinical Guardrails"
         subtitle="Can retrieval and hard clinical rules stop an LLM from approving foods that are risky for a patient's conditions? Built and evaluated three pipelines on real NHANES patients at UConn's MINDS Lab."
-        status="Completed"
         stack={["Python", "Llama 3.3 70B", "GraphRAG", "Rule Engine"]}
       />
 
