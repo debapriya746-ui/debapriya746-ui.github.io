@@ -62,7 +62,7 @@ export const experience = [
   {
     title: "Graduate Researcher",
     org: "UConn MINDS Lab (Independent Study)",
-    date: "May 2026 – Present",
+    date: "May 2026 – Dec 2026",
     sub: null,
     bullets: [
       "Built and evaluated LLM pipelines with GraphRAG retrieval and a clinical rule engine on NHANES patient data, raising recall of risky foods from 53.7% to 77.9%.",
@@ -98,7 +98,7 @@ export const projects = [
     shortTitle: "LLM Dietary Guardrails",
     title: "Safer LLM Dietary Advice with Clinical Guardrails",
     category: "LLM, Multimodal & Agentic AI",
-    date: "May 2026 – Present",
+    date: "May 2026 – Dec 2026",
     stack: ["Python", "Llama 3.3 70B", "GraphRAG", "Rule Engine"],
     summary:
       "Added GraphRAG retrieval and a clinical rule engine to an LLM, raising the share of risky foods it correctly flags from 53.7% to 77.9%.",
