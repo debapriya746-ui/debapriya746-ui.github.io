@@ -257,7 +257,7 @@ export const skills = [
 export const education = [
   {
     title: "University of Connecticut, Storrs, CT",
-    sub: "M.S. Data Science · GPA 3.94/4.00",
+    sub: "M.S. Data Science · GPA 3.95/4.00",
     date: "Dec 2026",
     bullets: [
       "Coursework: Machine Learning, Applied Statistics, Causal Inference, Time Series, Data Mining, Data Visualization.",
